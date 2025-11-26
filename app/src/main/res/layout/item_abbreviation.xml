@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/_8sdp"
+    android:background="@drawable/item_bg"
+    android:orientation="vertical"
+    android:padding="@dimen/_16sdp"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingEnd="@dimen/_8sdp"
+        >
+
+        <TextView
+            android:id="@+id/tvWordName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/intialize_word"
+            android:textColor="@color/colorWhite"
+            android:textSize="@dimen/_18ssp"
+            android:fontFamily="@font/firam"
+            android:paddingEnd="@dimen/_8sdp"
+            />
+
+        <ImageView
+            android:id="@+id/ivSpeaker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="Speaker"
+            android:padding="@dimen/_4sdp"
+            android:src="@drawable/ic_speaker"
+            />
+
+        <ImageView
+            android:id="@+id/ivBookmark"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="Bookmark"
+            android:padding="@dimen/_4sdp"
+            android:src="@drawable/ic_bookmark"
+            />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/definition"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:text="@string/word_init"
+        android:textSize="@dimen/_12ssp"
+        android:textColor="?attr/colorAccent"
+        android:fontFamily="@font/firam"
+        android:maxLines="1"
+        android:ellipsize="marquee"
+        android:paddingVertical="@dimen/_5sdp"
+        android:drawableStart="@drawable/ic_copy"
+        android:drawablePadding="@dimen/_8sdp"
+        android:drawableTint="?attr/colorAccent"
+        android:background="@drawable/rounded_border_background_white"
+        android:padding="@dimen/_8sdp"
+        />
+
+</LinearLayout>

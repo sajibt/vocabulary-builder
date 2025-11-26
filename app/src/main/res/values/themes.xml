@@ -1,0 +1,96 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.Learnms" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorGrey</item>
+        <item name="colorPrimaryVariant">@color/colorGreyDark</item>
+        <item name="colorOnPrimary">@color/colorBlack</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/colorPurple</item>
+        <item name="colorSecondaryVariant">@color/colorPurpleDark</item>
+        <item name="colorOnSecondary">@color/colorWhite</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+
+        <item name="android:windowBackground">@color/colorGreyDark</item>
+    </style>
+
+    <!-- Theme RED -->
+    <style name="Theme.RED" parent="Theme.Learnms">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorRedP</item>
+        <item name="colorPrimaryVariant">@color/colorGreyDark</item>
+        <item name="colorOnPrimary">@color/colorBlack</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/colorRed</item>
+        <item name="colorSecondaryVariant">@color/colorRedDark</item>
+        <item name="colorOnSecondary">@color/colorWhite</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!-- Theme Yellow -->
+    <style name="Theme.YELLOW" parent="Theme.Learnms">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorYellowP</item>
+        <item name="colorPrimaryVariant">@color/colorGreyDark</item>
+        <item name="colorOnPrimary">@color/colorBlack</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/colorYellow</item>
+        <item name="colorSecondaryVariant">@color/colorYellowDark</item>
+        <item name="colorOnSecondary">@color/colorWhite</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!-- Theme GREEN -->
+    <style name="Theme.GREEN" parent="Theme.Learnms">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorGreenP</item>
+        <item name="colorPrimaryVariant">@color/colorGreyDark</item>
+        <item name="colorOnPrimary">@color/colorBlack</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/colorGreen</item>
+        <item name="colorSecondaryVariant">@color/colorGreenDark</item>
+        <item name="colorOnSecondary">@color/colorWhite</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!--   THEME CYAN-->
+    <style name="Theme.CYAN" parent="Theme.Learnms">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorCyanP</item>
+        <item name="colorPrimaryVariant">@color/colorGreyDark</item>
+        <item name="colorOnPrimary">@color/colorBlack</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/colorCyan</item>
+        <item name="colorSecondaryVariant">@color/colorCyanDark</item>
+        <item name="colorOnSecondary">@color/colorWhite</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!-- THEME PURPLE-->
+
+    <style name="Theme.PURPLE" parent="Theme.Learnms">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorPurpleP</item>
+        <item name="colorPrimaryVariant">@color/colorGreyDark</item>
+        <item name="colorOnPrimary">@color/colorWhite</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/colorPurple</item>
+        <item name="colorSecondaryVariant">@color/colorPurpleDark</item>
+        <item name="colorOnSecondary">@color/colorWhite</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+
+</resources>

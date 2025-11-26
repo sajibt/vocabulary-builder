@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?attr/colorPrimaryVariant"
+    android:padding="16dp"
+    android:layout_margin="8dp">
+
+    <!-- First row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/_4sdp"
+        android:layout_marginBottom="@dimen/_10sdp">
+
+        <TextView
+            android:id="@+id/word1_text_view"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_border_background_white"
+            android:textSize="16sp"
+            android:padding="16dp" />
+
+        <TextView
+            android:id="@+id/definition1_text_view"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_border_background_white"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:layout_marginStart="8dp" /> <!-- Add margin here -->
+    </LinearLayout>
+
+    <!-- Second row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/_10sdp">
+
+        <TextView
+            android:id="@+id/word2_text_view"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_border_background_white"
+            android:textSize="16sp"
+            android:padding="16dp" />
+
+        <TextView
+            android:id="@+id/definition2_text_view"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_border_background_white"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:layout_marginStart="8dp" /> <!-- Add margin here -->
+    </LinearLayout>
+
+    <!-- Third row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/_10sdp">
+
+        <TextView
+            android:id="@+id/word3_text_view"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_border_background_white"
+            android:textSize="16sp"
+            android:padding="16dp" />
+
+        <TextView
+            android:id="@+id/definition3_text_view"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_border_background_white"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:layout_marginStart="8dp" /> <!-- Add margin here -->
+    </LinearLayout>
+
+    <!-- Fourth row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/_10sdp">
+
+        <TextView
+            android:id="@+id/word4_text_view"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_border_background_white"
+            android:textSize="16sp"
+            android:padding="16dp" />
+
+        <TextView
+            android:id="@+id/definition4_text_view"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_border_background_white"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:layout_marginStart="8dp" /> <!-- Add margin here -->
+    </LinearLayout>
+
+    <!-- Fifth row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/_10sdp">
+
+        <TextView
+            android:id="@+id/word5_text_view"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_border_background_white"
+            android:textSize="16sp"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:padding="16dp" />
+
+        <TextView
+            android:id="@+id/definition5_text_view"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_border_background_white"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:layout_marginStart="8dp" /> <!-- Add margin here -->
+    </LinearLayout>
+
+    <!-- Result TextView -->
+    <TextView
+        android:layout_margin="@dimen/_10sdp"
+        android:id="@+id/correct_answer_text_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/aspekta"
+        android:textSize="@dimen/_13sdp"
+        android:paddingStart="@dimen/_10sdp"
+        android:textColor="?attr/colorAccent"
+        android:layout_gravity="center"
+        android:paddingEnd="10dp"
+        android:paddingTop="@dimen/_12sdp"
+        android:paddingBottom="@dimen/_12sdp"
+        android:background="@drawable/rounded_border_background_white"
+        android:gravity="center"
+        android:visibility="gone"
+        />
+
+    <!-- Refresh Button -->
+    <Button
+        android:id="@+id/refresh_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:paddingStart="@dimen/_10sdp"
+        android:paddingEnd="@dimen/_10sdp"
+        android:text="New Pair"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:textSize="@dimen/_14sdp"
+        android:fontFamily="@font/unisansh"
+        android:letterSpacing="0.2"
+        android:textColor="@color/w1"
+        android:background="@drawable/rounded_border_background_white"
+        android:onClick="refreshData" />
+
+        <!-- AdView for banner ad -->
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="wrap_content"
+            android:layout_marginTop="@dimen/_33sdp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            app:adSize="BANNER"
+            app:adUnitId="@string/ad_mob_banner_id"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            />
+
+</LinearLayout>
+</ScrollView>

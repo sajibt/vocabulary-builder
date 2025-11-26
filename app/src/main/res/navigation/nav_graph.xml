@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mainFragment">
+
+    <fragment
+        android:id="@+id/exploreFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.ExploreFragment"
+        android:label="fragment_explore"
+        tools:layout="@layout/fragment_explore" />
+
+    <fragment
+        android:id="@+id/explorerListFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.ExplorerListFragment"
+        android:label="fragment_explorer_list"
+        tools:layout="@layout/fragment_explorer_list">
+
+        <action
+            android:id="@+id/action_explorerListFragment_to_exploreFragment"
+            app:destination="@id/exploreFragment" />
+
+    </fragment>
+
+    <!--    Verb fragmetng-->
+    <fragment
+        android:id="@+id/verbFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.VerbFragment"
+        android:label="fragment_verb"
+        tools:layout="@layout/fragment_verb" />
+    <fragment
+        android:id="@+id/verbFragmentFav"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.VerbFav"
+        android:label="fragment_verb_fav"
+        tools:layout="@layout/fragment_verb_fav" />
+
+    <!--    regualr verb frgmetn-->
+    <fragment
+        android:id="@+id/RverbFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.VerbFragment"
+        android:label="fragment_verb"
+        tools:layout="@layout/fragment_r_verb" />
+    <fragment
+        android:id="@+id/RverbFragmentFav"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.VerbFav"
+        android:label="fragment_verb_fav"
+        tools:layout="@layout/fragment_regular_verb_fav" />
+
+    <!--    idioms fragmetn quiz-->
+    <fragment
+        android:id="@+id/IdiomsQuiz"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.IdiomsQuiz"
+        android:label="fragment_idioms_quiz"
+        tools:layout="@layout/fragment_quiz" />
+
+    <fragment
+        android:id="@+id/VerbQuiz"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.VerbsQuiz"
+        android:label="fragment_verb_quiz"
+        tools:layout="@layout/fragment_quiz" />
+
+
+    <fragment
+        android:id="@+id/learnFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.LearnFragment"
+        android:label="fragment_learn"
+        tools:layout="@layout/fragment_learn">
+        <argument
+            android:name="categoryTitle"
+            app:argType="string" />
+
+
+        <action
+            android:id="@+id/action_learnFragment_to_exploreFragment"
+            app:destination="@id/exploreFragment" />
+
+        <action
+            android:id="@+id/action_learnFragment_to_lessonFragment"
+            app:destination="@id/lessonFragment" />
+
+        <action
+            android:id="@+id/action_learnFragment_to_categoryFragment"
+            app:destination="@id/categoryFragment" />
+
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/lessonFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.LessonFragment"
+        android:label="fragment_lesson"
+        tools:layout="@layout/fragment_lesson">
+        <argument
+            android:name="grammarLessonItem"
+            app:argType="englishlearn.vocabularygame.vocabbuilder.models.lesson.GrammarLessonItem" />
+        <!--        <action-->
+        <!--            android:id="@+id/action_lessonFragment_pop"-->
+        <!--            app:destination="@id/categoryFragment"-->
+        <!--            app:popUpTo="@id/lessonFragment"-->
+        <!--            app:popUpToInclusive="true" />-->
+    </fragment>
+
+    <fragment
+        android:id="@+id/categoryFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.CategoryFragment"
+        android:label="fragment_category"
+        tools:layout="@layout/fragment_category">
+        <argument
+            android:name="categoryTitle"
+            app:argType="string" />
+
+        <!--        <action-->
+        <!--            android:id="@+id/actionCategoryFragmentSelf"-->
+        <!--            app:destination="@id/categoryFragment"/>-->
+
+        <action
+            android:id="@+id/action_categoryFragment_to_lessonFragment"
+            app:destination="@id/lessonFragment"
+            app:popUpTo="@id/categoryFragment">
+            <argument
+                android:name="grammarLessonItem"
+                app:argType="englishlearn.vocabularygame.vocabbuilder.models.lesson.GrammarLessonItem" />
+        </action>
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.MainFragment"
+        android:label="fragment_main"
+        tools:layout="@layout/fragment_main">
+
+        <action
+            android:id="@+id/action_mainFragment_to_learnFragment"
+            app:destination="@id/learnFragment" />
+
+        <action
+            android:id="@+id/action_mainFragment_to_lessonFragment"
+            app:destination="@id/lessonFragment">
+
+        </action>
+
+
+        <action
+            android:id="@+id/action_mainFragment_to_communityFragment"
+            app:destination="@id/communityFragment" />
+
+        <action
+            android:id="@+id/action_mainFragment_to_explorerFragment"
+            app:destination="@id/exploreFragment" />
+
+
+        <action
+            android:id="@+id/action_mainFragment_to_verbFragment"
+            app:destination="@id/verbFragment" />
+
+
+        <action
+            android:id="@+id/action_mainFragment_to_categoryFragment"
+            app:destination="@id/categoryFragment" />
+
+
+        <!--        ifor wordtwistlist fragmetn-->
+        <action
+            android:id="@+id/action_mainFragment_to_wordTwist"
+            app:destination="@id/WordTwistFragment" />
+
+
+        <!--       favorite list Fragmetns -->
+        <action
+            android:id="@+id/action_mainFragment_to_mainfav"
+            app:destination="@id/favoriteFragment" />
+        <action
+            android:id="@+id/action_mainFragment_to_favoriteVerbsFragment"
+            app:destination="@id/verbFragmentFav" />
+
+        <!--        verb  viewpager fragmetn -->
+        <action
+            android:id="@+id/action_mainFragment_to_verbViewPager"
+            app:destination="@id/verbViewPager" />
+
+
+        <!--        phrasal veb veiwpager-->
+        <action
+            android:id="@+id/action_mainFragment_to_phrasalViewPager"
+            app:destination="@id/PhrasalViewPager" />
+
+
+        <!--         itels-->
+        <action
+            android:id="@+id/action_mainFragment_to_ieltsViewPager"
+            app:destination="@id/IeltsViewPager" />
+
+        <!--        daily word  tabfragmetnt-->
+        <action
+            android:id="@+id/action_mainFragment_to_dailyWordViewPager"
+            app:destination="@id/dailyWordViewPager" />
+
+
+        <!--        Abbreviations-->
+        <action
+            android:id="@+id/action_mainFragment_to_abbreviationsViewPager"
+            app:destination="@id/AbbreviationsViewPager" />
+
+
+        <!--        //regular viewpager-->
+        <action
+            android:id="@+id/action_mainFragment_to_rverbViewPager"
+            app:destination="@id/RverbViewPager" />
+
+        <!--        proverbs-->
+        <action
+            android:id="@+id/action_mainFragment_to_proverbsViewPager"
+            app:destination="@id/ProverbsViewPager" />
+
+        <action
+            android:id="@+id/action_mainFragment_to_idiomsViewPager"
+            app:destination="@id/IdiomsViewPager" />
+
+        <!--        for game wrod scrujmle category list -->
+        <action
+            android:id="@+id/action_wordTwistListFragment_to_wordScrambleFragment"
+            app:destination="@id/WordTwistFragment" />
+
+
+        <!--        for  falashcard  list stat-->
+        <action
+            android:id="@+id/action_mainFragment_to_flashCardFragment"
+            app:destination="@id/FlashCardFragment" />
+
+        <!--        gre-->
+        <action
+            android:id="@+id/action_mainFragment_to_gre_flashCardFragment"
+            app:destination="@id/GreFlashCardFragment" />
+
+        <!--        daily-->
+        <action
+            android:id="@+id/action_mainFragment_to_daily_flashCardFragment"
+            app:destination="@id/DailyFlashCardFragment" />
+
+        <!--        proverbs-->
+        <action
+            android:id="@+id/action_mainFragment_to_proverbs_flashCardFragment"
+            app:destination="@id/ProverbsFlashCardFragment" />
+
+        <!--        idioms-->
+        <action
+            android:id="@+id/action_mainFragment_to_idioms_flashCardFragment"
+            app:destination="@id/IdiomsFlashCardFragment" />
+
+        <!--        flashcard List end-->
+
+
+        <!--        word paris from main-->
+        <action
+            android:id="@+id/action_mainFragment_to_wordPairsFragment"
+            app:destination="@id/WordPairsFragment" />
+
+
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/communityFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.CommunityFragment"
+        android:label="fragment_community"
+        tools:layout="@layout/fragment_community">
+        <action
+            android:id="@+id/action_communityFragment_to_quizFragment"
+            app:destination="@id/quizFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/fontSettingFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.FontSettingFragment"
+        android:label="fragment_font_setting"
+        tools:layout="@layout/fragment_font_setting" />
+    <fragment
+        android:id="@+id/quizFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.QuizFragment"
+        android:label="fragment_quiz"
+        tools:layout="@layout/fragment_quiz" />
+    <fragment
+        android:id="@+id/favoriteFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.FavoriteFragment"
+        android:label="fragment_favorite"
+        tools:layout="@layout/fragment_favorite" />
+
+
+    <fragment
+        android:id="@+id/favoriteListFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.FavoriteListFragment"
+        android:label="FavoriteListFragment"
+        tools:layout="@layout/fragment_favorite_list">
+
+    </fragment>
+
+
+    <!--    for verb view pager fragmetn-->
+    <fragment
+        android:id="@+id/verbViewPager"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.VerbTabFragment"
+        android:label="VerbViewPagerFragment">
+        <action
+            android:id="@+id/action_verbViewPager_to_verbFragment"
+            app:destination="@id/verbFragment" />
+        <action
+            android:id="@+id/action_verbViewPager_to_verbFavFragment"
+            app:destination="@id/verbFragmentFav" />
+    </fragment>
+
+    <!--    regular verb tab-->
+    <fragment
+        android:id="@+id/RverbViewPager"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.RegularVerbTabFragment"
+        android:label="RegularVerbViewPagerFragment">
+        <action
+            android:id="@+id/action_verbViewPager_to_verbFragment"
+            app:destination="@id/RverbFragment" />
+        <action
+            android:id="@+id/action_verbViewPager_to_verbFavFragment"
+            app:destination="@id/RverbFragmentFav" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/ProverbsViewPager"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.ProverbsTabFragment"
+        android:label="ProverbsViewPagerFragment">
+
+    </fragment>
+
+
+    <!-- for   idioms view pager-->
+    <fragment
+        android:id="@+id/IdiomsViewPager"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.IdiomsTabFragment"
+        android:label="IdiomsViewPagerFragment">
+
+    </fragment>
+
+    <!--    PHrasal verb tab viewpger fragmentgcc-->
+    <fragment
+        android:id="@+id/PhrasalViewPager"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.PhrasalTabFragment"
+        android:label="PhrasalViewPagerFragment">
+
+    </fragment>
+
+
+    <!--    ielts view pager-->
+    <fragment
+        android:id="@+id/IeltsViewPager"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.IeltsTabFragment"
+        android:label="IeltsPagerFragment">
+
+    </fragment>
+
+    <!--    //daily wrods pager-->
+    <fragment
+        android:id="@+id/dailyWordViewPager"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.DailyWordTabFragment"
+        android:label="DailyWordPagerFragment">
+
+    </fragment>
+
+
+    <!--   Abbreviations  view pager-->
+    <fragment
+        android:id="@+id/AbbreviationsViewPager"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.AbbreviationTabFragment"
+        android:label="AbbreviationsPagerFragment">
+
+    </fragment>
+
+
+    <!--    for wordtwist/ word scrumble game fragmetn-->
+    <fragment
+        android:id="@+id/WordTwistListFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.WordTwistList"
+        android:label="fragment_word_twist_list"
+        tools:layout="@layout/fragment_explorer_list">
+
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/WordTwistFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.games.WordScrambleFragment"
+        android:label="fragment_explore"
+        tools:layout="@layout/fragment_word_scramble">
+        <!--        // pass category name as arguemtn in wordstwistfragmetn-->
+        <argument
+            android:name="selectedCategory"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_mainFragment_to_wordTwist"
+            app:destination="@id/WordTwistFragment"
+            app:enterAnim="@anim/slide_up_anim"
+            app:exitAnim="@anim/slide_down_anim" />
+    </fragment>
+
+
+    <!--    flashcard detals fragment-->
+    <!--    ielts -->
+    <fragment
+        android:id="@+id/FlashCardFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.flashcard.FlashcardFragment"
+        android:label="flash_card_fragment"
+        tools:layout="@layout/flashcard_fragment">
+        <action
+            android:id="@+id/action_flashCardFragment_to_flashcardDetailsFragment"
+            app:destination="@id/flashcardDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/flashcardDetailsFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.flashcard.FlashcardDetailsFragment"
+        android:label="flashcard_details_fragment"
+        tools:layout="@layout/flashcard_details">
+        <argument
+            android:name="word"
+            app:argType="englishlearn.vocabularygame.vocabbuilder.data.entities.IeltsWordEntity" />
+    </fragment>
+    <!--    gre-->
+    <fragment
+        android:id="@+id/gre_flashcardDetailsFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.flashcard.GreFlashCardDetailsFragment"
+        android:label="gre_flashcard_details_fragment"
+        tools:layout="@layout/flashcard_details">
+        <argument
+            android:name="word"
+            app:argType="englishlearn.vocabularygame.vocabbuilder.data.entities.GreEntity" />
+    </fragment>
+    <fragment
+        android:id="@+id/GreFlashCardFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.flashcard.GreFlashCardFragment"
+        android:label="gre_flash_card_fragment"
+        tools:layout="@layout/flashcard_fragment">
+        <action
+            android:id="@+id/action_greFlashCardFragment_to_flashcardDetailsFragment"
+            app:destination="@id/gre_flashcardDetailsFragment" />
+    </fragment>
+    <!--    daily word-->
+
+    <fragment
+        android:id="@+id/daily_flashcardDetailsFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.flashcard.DailyWordDetailsFragment"
+        android:label="daily_flashcard_details_fragment"
+        tools:layout="@layout/flashcard_details">
+        <argument
+            android:name="word"
+            app:argType="englishlearn.vocabularygame.vocabbuilder.data.entities.DailyWordEntity" />
+    </fragment>
+    <fragment
+        android:id="@+id/DailyFlashCardFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.flashcard.DailyWordFlashCard"
+        android:label="daily_flash_card_fragment"
+        tools:layout="@layout/flashcard_fragment">
+        <action
+            android:id="@+id/action_greFlashCardFragment_to_flashcardDetailsFragment"
+            app:destination="@id/daily_flashcardDetailsFragment" />
+    </fragment>
+    <!--    proverbs-->
+
+    <fragment
+        android:id="@+id/proverbs_flashcardDetailsFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.flashcard.ProverbsDetailsFragment"
+        android:label="proverbs_flashcard_details_fragment"
+        tools:layout="@layout/flashcard_details">
+        <argument
+            android:name="word"
+            app:argType="englishlearn.vocabularygame.vocabbuilder.data.entities.ProverbEntity" />
+    </fragment>
+    <fragment
+        android:id="@+id/ProverbsFlashCardFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.flashcard.ProverbsFlashCard"
+        android:label="proverbs_flash_card_fragment"
+        tools:layout="@layout/flashcard_fragment">
+        <action
+            android:id="@+id/action_proverbsFlashCardFragment_to_flashcardDetailsFragment"
+            app:destination="@id/proverbs_flashcardDetailsFragment" />
+    </fragment>
+
+    <!--    idioms-->
+    <fragment
+        android:id="@+id/idioms_flashcardDetailsFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.flashcard.IdiomsDetailsFragment"
+        android:label="idioms_flashcard_details_fragment"
+        tools:layout="@layout/flashcard_details">
+        <argument
+            android:name="word"
+            app:argType="englishlearn.vocabularygame.vocabbuilder.data.entities.IdiomsEntity" />
+    </fragment>
+    <fragment
+        android:id="@+id/IdiomsFlashCardFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.flashcard.IdiomsFlashCard"
+        android:label="idioms_flash_card_fragment"
+        tools:layout="@layout/flashcard_fragment">
+        <action
+            android:id="@+id/action_idioms_FlashCardFragment_to_flashcardDetailsFragment"
+            app:destination="@id/idioms_flashcardDetailsFragment" />
+    </fragment>
+
+
+    <!--    flahscard deatl framge en d her e-->
+
+    <!--    word pairs fragment-->
+    <fragment
+        android:id="@+id/WordPairsFragment"
+        android:name="englishlearn.vocabularygame.vocabbuilder.fragments.games.WordPairsFragment"
+        android:label="fragment_word_pairs"
+        tools:layout="@layout/fragment_word_pairs">
+        <argument
+            android:name="selectedCategory"
+            app:argType="string" />
+    </fragment>
+
+
+</navigation>

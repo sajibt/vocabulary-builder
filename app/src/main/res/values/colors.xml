@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!--    custom colors-->
+    <color name="colorGrey">#363646</color>
+    <color name="colorGreyDark">#121217</color>
+
+
+    <!--    Varients for dark g-->
+    <color name="colorBlack1">#010101</color>
+    <color name="colorBlack2">#010101</color>
+    <color name="colorBlack3">#1B1E24</color>
+    <color name="colorBlack4">#010101</color>
+
+    <color name="text_high_emphasis">#B8000000</color>
+    <color name="text_medium_emphasis">#99000000</color>
+    <color name="text_helper">#73000000</color>
+    <color name="text_disabled">#42000000</color>
+    <color name="hint">#57000000</color>
+    <color name="tab_text_selected">#404040</color>
+    <color name="tab_text_unselected">#66404040</color>
+
+    <color name="wrongAnswer">#f1523d</color>
+    <color name="correctAnswer">#088976</color>
+
+
+
+    <!--    Varietns fo white -->
+    <color name="w1">#edf6f9</color>
+    <color name="w2">#fdf0d5</color>
+    <color name="w3">#f7ede2</color>
+    <color name="w4">#E1E2E2</color>
+    <color name="w5">#e5e5e5</color>
+
+    <color name="colorYellowP">#3B2D1E</color> <!-- Yellow main for card -->
+    <color name="colorYellow">#dda15e</color>
+    <color name="colorYellowDark">#bc6c25</color>
+
+    <color name="colorRedP">#312121</color> <!-- Red main for card -->
+    <color name="colorRed">#fe6d73</color>
+    <color name="colorRedDark"> #852A2D</color>
+
+    <color name="colorGreenP">#2D352E</color> <!-- Purple main for card -->
+    <color name="colorGreen">#52b788</color>
+    <color name="colorGreenDark">#4A8B53</color>
+
+    <color name="colorBlueP">#2B2D37</color> <!-- blue main for card -->
+    <color name="colorBlue">#7E9CD8</color>
+    <color name="colorBlueDark">#5d57a3</color>
+
+    <!--    <color name="colorBlue">#72ADFF</color>-->
+    <!--    <color name="colorBlueDark">#599EFD</color>-->
+
+    <color name="colorp1">#9f86c0</color>
+    <color name="colorgrey1">#7d8597</color>
+    <color name="colorgray2">#979dac</color>
+    <color name="colorwhite1">#ecebe4</color>
+
+
+    <color name="colorWhite">#eef0f2</color>
+    <color name="colorWhite1">#d6cfcb</color>
+    <color name="colorBlack">#000000</color>
+    <color name="colorGreyText">#BCBCBC</color>
+
+
+    <!--    for cyan-->
+
+    <color name="colorCyanP">#16292A</color> <!-- Purple main for card -->
+    <color name="colorCyan">#3dccc7</color> <!-- Cyan -->
+    <color name="colorCyanDark">#0E4F4C</color> <!-- Dark Cyan -->
+
+
+    <!--    for purple -->
+
+    <color name="colorPurpleP">#352E42</color> <!-- Purple main for card -->
+    <color name="colorPurple">#957FB8</color> <!-- Purple -->
+    <color name="colorPurpleDark">#4B3C7A</color> <!-- Dark Purple -->
+
+
+    <!--    For main -->
+    <color name="colorblue">#F8011E2D</color>
+    <color name="colorblues">#4895ef</color>
+    <color name="colorblued">#023e8a</color>
+
+
+    <!--    for black white  default-->
+    <color name="colorwbp">#252530</color>
+    <color name="colorwb">#dcdcdd</color>
+<!--    <color name="colorwb">#5c677d</color>-->
+    <color name="colorwbd">#2d2d39</color>
+
+</resources>

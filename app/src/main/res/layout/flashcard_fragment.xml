@@ -1,0 +1,85 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorPrimaryVariant">
+
+    <!-- First LinearLayout with flashcard and buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- TextView for the flashcard title -->
+        <TextView
+            android:id="@+id/flashcardTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/_30sdp"
+            android:paddingEnd="@dimen/_30sdp"
+            android:layout_marginBottom="@dimen/_20sdp"
+            android:layout_marginTop="32dp"
+            android:textSize="@dimen/_20sdp"
+            android:gravity="center"
+            android:background="@drawable/rounded_border_background_white"
+            android:fontFamily="@font/unisansh"
+            android:textAllCaps="true"
+            android:textColor="?attr/colorAccent"
+            android:padding="@dimen/_8sdp"
+            android:text="Demo Word" />
+
+        <!-- LinearLayout to hold the buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="@dimen/_48sdp"
+            android:gravity="center_horizontal">
+
+            <!-- Button for "Remember" -->
+            <Button
+                android:id="@+id/rememberButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="24dp"
+                android:fontFamily="@font/unisansh"
+                android:paddingEnd="24dp"
+                android:text="Remember"
+                android:letterSpacing="0.1"
+                android:textColor="@android:color/white"
+                android:background="@drawable/rounded_border_background"
+                android:textAllCaps="false" />
+
+            <Space
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="wrap_content" />
+
+            <!-- Button for "Not Remember" -->
+            <Button
+                android:id="@+id/notRememberButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:letterSpacing="0.1"
+                android:fontFamily="@font/unisansh"
+                android:text="Not Remember"
+                android:textColor="@android:color/white"
+                android:background="@drawable/table_border"
+                android:textAllCaps="false" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+    <!-- AdView for banner ad -->
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/adView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        app:adSize="BANNER"
+        app:adUnitId="@string/ad_mob_banner_id" />
+</RelativeLayout>

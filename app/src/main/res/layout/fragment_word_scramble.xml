@@ -1,0 +1,304 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorPrimaryVariant"
+    android:layout_gravity="center"
+    android:padding="16dp">
+    <!--    android:layout_marginTop="@dimen/_30sdp"-->
+    <!--    android:gravity="center_vertical"-->
+
+
+    <!-- ImageView for logo -->
+    <ImageView
+        android:layout_marginTop="@dimen/_28sdp"
+        android:id="@+id/imageViewLogo"
+        android:layout_width="@dimen/_48sdp"
+        android:layout_height="@dimen/_48sdp"
+        android:contentDescription="Logo"
+        android:padding="@dimen/_8sdp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/_2sdp"
+        android:background="@drawable/word_cat_border"
+        android:src="@drawable/wt" />
+
+    <!-- TextView for game description -->
+    <TextView
+        android:id="@+id/textViewDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imageViewLogo"
+        android:gravity="center"
+        android:text="Where Words Twist"
+        android:textColor="?attr/colorSecondary"
+        android:layout_marginBottom="@dimen/_20sdp"
+        android:textSize="16sp"
+        android:layout_marginTop="@dimen/_3sdp"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="@font/nunito_bold"
+        android:letterSpacing="0.08"
+        android:paddingStart="@dimen/_10sdp"
+        android:paddingEnd="@dimen/_10sdp"
+        android:textAllCaps="true"
+
+        />
+
+    <TextView
+        android:id="@+id/textViewWord"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textViewDescription"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:background="@drawable/rounded_border_background"
+        android:fontFamily="@font/sp_bold"
+        android:letterSpacing="0.03"
+        android:paddingStart="@dimen/_10sdp"
+        android:paddingEnd="@dimen/_10sdp"
+        android:text="WordTwist"
+        android:textAllCaps="true"
+        android:textColor="@color/w1"
+        android:textSize="24sp"
+        />
+
+
+    <EditText
+        android:id="@+id/editTextAnswer"
+        style="@style/EditTextStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textViewWord"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/edit_text_bg"
+        android:enabled="false"
+        android:fontFamily="@font/firan"
+        android:hint="Press Start to begin" />
+
+
+    <LinearLayout
+        android:id="@+id/checkFeedbackLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/editTextAnswer"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonCheck"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_button_background"
+            android:fontFamily="@font/firan"
+            android:gravity="center"
+            android:text="Check" />
+
+
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/textViewHintedResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/checkFeedbackLayout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/table_border"
+        android:fontFamily="@font/sp_bold"
+        android:letterSpacing="0.1"
+        android:paddingStart="@dimen/_10sdp"
+        android:paddingEnd="@dimen/_10sdp"
+        android:textAllCaps="true"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/buttonsLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textViewHintedResult"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="@font/firan"
+        android:orientation="horizontal"
+        tools:ignore="NotSibling">
+
+
+        <Button
+            android:id="@+id/buttonHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/rounded_button_background"
+            android:text="Hint" />
+
+        <Button
+            android:id="@+id/buttonStartGame"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:background="?attr/colorSecondaryVariant"
+            android:text="Start Game"
+            android:textColor="@color/w1" />
+
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/textViewTimer"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="@dimen/_8sdp"
+        android:background="@drawable/circle_dot"
+        android:fontFamily="@font/sp_bold"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:letterSpacing="0.1"
+        android:textAlignment="center"
+        android:textAllCaps="true"
+        android:textColor="@color/colorBlack3"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/scoreTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/editTextAnswer"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="@dimen/_2sdp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/table_border"
+        android:fontFamily="@font/nunito_bold"
+        android:gravity="center"
+        android:letterSpacing="0.1"
+        android:paddingStart="@dimen/_2sdp"
+        android:paddingEnd="@dimen/_2sdp"
+        android:text="Score: 0"
+        android:textAlignment="center"
+        android:textAllCaps="true"
+        android:textColor="@color/colorBlack3"
+        android:textSize="@dimen/_10sdp"
+        android:textStyle="bold"
+        android:visibility="gone"
+
+        />
+
+    <!--    <TextView-->
+    <!--        android:id="@+id/attemptsTextView"-->
+    <!--        android:layout_width="wrap_content"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:text="3"-->
+    <!--        android:visibility="gone"-->
+    <!--        android:layout_below="@id/scoreTextView"-->
+    <!--        android:layout_marginTop="8dp"/>-->
+
+
+    <TextView
+        android:id="@+id/attemptsTextView"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="@dimen/_8sdp"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:visibility="gone" />
+
+
+    <!--    <TextView-->
+    <!--        android:id="@+id/textViewTimer"-->
+    <!--        android:layout_width="wrap_content"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_alignParentStart="true"-->
+    <!--        android:layout_alignParentTop="true"-->
+    <!--        android:layout_marginStart="16dp"-->
+    <!--        android:layout_marginTop="16dp"-->
+    <!--        android:text="60"-->
+    <!--        android:textColor="@android:color/white"-->
+    <!--        android:textSize="24sp"-->
+    <!--        android:visibility="gone"-->
+    <!--        />-->
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardViewTimeTaken"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/buttonsLayout"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:visibility="gone"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="4dp">
+
+        <TextView
+            android:id="@+id/textViewTimeTaken"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:fontFamily="@font/sp_bold"
+            android:gravity="center"
+            android:padding="@dimen/_6sdp"
+            android:textAllCaps="true"
+            android:textColor="@color/w1"
+
+            android:textSize="@dimen/_12sdp"
+            android:textStyle="bold" />
+
+    </androidx.cardview.widget.CardView>
+<!--    <com.google.android.gms.ads.AdView-->
+<!--        android:id="@+id/adView"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_gravity="bottom"-->
+<!--        android:layout_alignParentBottom="true"-->
+<!--        android:layout_centerHorizontal="true"-->
+<!--        android:layout_marginBottom="16dp"-->
+<!--        app:adSize="BANNER"-->
+<!--        app:adUnitId="@string/ad_mob_test_banner_id" />-->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="bottom"
+        android:layout_marginTop="620dp"
+        android:orientation="vertical">
+
+<!--        <com.google.android.gms.ads.AdView-->
+<!--            android:id="@+id/adView"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_gravity="bottom"-->
+<!--            android:layout_marginTop="8dp"-->
+<!--            android:layout_marginBottom="8dp"-->
+<!--            android:visibility="visible"-->
+<!--            app:adSize="BANNER"-->
+<!--            app:adUnitId="@string/ad_mob_test_banner_id" />-->
+
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center_horizontal"
+            app:adSize="BANNER"
+            app:adUnitId="@string/ad_mob_banner_id"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+    </RelativeLayout>
+
+
+
+</RelativeLayout>

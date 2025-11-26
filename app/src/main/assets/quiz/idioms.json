@@ -1,0 +1,4344 @@
+{
+  "quiz": [
+    {
+      "question": "To cross the street illegally - not in the place allotted for pedestrians?",
+      "choices": {
+        "A": "Nest Egg",
+        "B": "Out On The Town",
+        "C": "Let Bygones Be Bygones",
+        "D": "Jaywalk"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When someone is not skilled enough to handle/complete something?",
+      "choices": {
+        "A": "No Room to Swing a Cat",
+        "B": "Smell A Rat",
+        "C": "Can't Cut The Mustard",
+        "D": "Rule Of Thumb"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you ask someone to become quiet in a rude manner: to shut up?",
+      "choices": {
+        "A": "Curiosity Killed The Cat",
+        "B": "Van Gogh's ear for music",
+        "C": "Put a sock in it",
+        "D": "Son of a Gun"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you are overemotional at the moment you do not think twice about things you say or do?",
+      "choices": {
+        "A": "In The Heat Of The Moment",
+        "B": "Blessing in disguise",
+        "C": "Dead Ringer",
+        "D": "When It Rains, It Pours"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When someone talks more than actually does?",
+      "choices": {
+        "A": "A Chip On Your Shoulder",
+        "B": "All Bark And No Bite",
+        "C": "Knee Jerk Reaction",
+        "D": "On Pins And Needles"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "To stop being interested in something you do?",
+      "choices": {
+        "A": "Dead Ringer",
+        "B": "The Whole Nine Yards",
+        "C": "A Picture Paints a Thousand Words",
+        "D": "Run out of steam"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Live your life now and enjoy what you have because at the end of it you can't take everything you possess with you?",
+      "choices": {
+        "A": "A Penny Saved Is A Penny Earned",
+        "B": "On Pins And Needles",
+        "C": "Off the Record",
+        "D": "You Can't Take it With You"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To the very end, to the last minute?",
+      "choices": {
+        "A": "Get Down to Brass Tacks",
+        "B": "Down To The Wire ",
+        "C": "New York Minute",
+        "D": "To Make A Long Story Short"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When you do not make accurate estimations and do something basing on your own experience. Also: your own tip or advise based on your own experience?",
+      "choices": {
+        "A": "All In The Same Boat",
+        "B": "Kick The Bucket",
+        "C": "Rule Of Thumb",
+        "D": "Run out of steam"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you agree to do more work than you can finally complete?",
+      "choices": {
+        "A": "Hit The Books",
+        "B": "Bite off more than you can chew",
+        "C": "Fuddy-duddy",
+        "D": "Hocus Pocus"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When a situation becomes worse?",
+      "choices": {
+        "A": "Hocus Pocus",
+        "B": "Long in the Tooth ",
+        "C": "Dark Horse",
+        "D": "Add insult to injury"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When you start relationships or friendship with something negative?",
+      "choices": {
+        "A": "Off On The Wrong Foot",
+        "B": "Sixth Sense",
+        "C": "Knock On Wood",
+        "D": "Start From Scratch"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "You say this phrase when you would like to hear someone's opinion?",
+      "choices": {
+        "A": "A penny for your thoughts",
+        "B": "Excuse my French",
+        "C": "Go Down Like A Lead Balloon",
+        "D": "Third time's the charm"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When you make someone leave his/her bed and do something?",
+      "choices": {
+        "A": "Cry Over Spilt Milk",
+        "B": "Pull the plug",
+        "C": "Rise and Shine",
+        "D": "Zero Tolerance"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "A picture or a photo can tell more about a person than words?",
+      "choices": {
+        "A": "Get Your Walking Papers",
+        "B": "Smell A Rat",
+        "C": "A Picture Paints a Thousand Words",
+        "D": "In The Heat Of The Moment"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "An unbelievable story, a lie?",
+      "choices": {
+        "A": "Hit The Hay",
+        "B": "Cock and Bull Story",
+        "C": "Nest Egg",
+        "D": "Live High on the Hog"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When something was rather promising in the beginning but appeared to be a failure?",
+      "choices": {
+        "A": "Off On The Wrong Foot",
+        "B": "Flash In The Pan",
+        "C": "Go Down Like A Lead Balloon",
+        "D": "A Fool And His Money Are Easily Parted"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When two or more people agree that they all have got no information about anything?",
+      "choices": {
+        "A": "Third time's the charm",
+        "B": "Your Guess Is As Good As Mine",
+        "C": "Use Your Loaf",
+        "D": "Dropping Like Flies"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "To take extreme risks?",
+      "choices": {
+        "A": "Pull the plug",
+        "B": "From Rags To Riches",
+        "C": "Go For Broke",
+        "D": "Have an Axe to Grind"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Any difficult situation, occasion or issue?",
+      "choices": {
+        "A": "Dark Horse",
+        "B": "Cut to the Chase",
+        "C": "A hot potato",
+        "D": "In The Heat Of The Moment"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you make everyone pay attention to you more than to someone else?",
+      "choices": {
+        "A": "Scot-free",
+        "B": "Dark Horse",
+        "C": "Get Down to Brass Tacks",
+        "D": "To Steal Someone's Thunder"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When you have a strong opinion about something and try to make other people to accept it. Also, to have problems with somebody?",
+      "choices": {
+        "A": "Fools' Gold",
+        "B": "Have an Axe to Grind",
+        "C": "From Rags To Riches",
+        "D": "Charley Horse"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Trying to live when you earn very little money?",
+      "choices": {
+        "A": "Green Room",
+        "B": "Off On The Wrong Foot",
+        "C": "Keep body and soul together",
+        "D": "A Leopard Can't Change His Spots"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "To get married?",
+      "choices": {
+        "A": "Nest Egg",
+        "B": "Van Gogh's ear for music",
+        "C": "Elvis has left the building",
+        "D": "Tie the knot"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Being too curious can be dangerous?",
+      "choices": {
+        "A": "Every Cloud Has A Silver Lining",
+        "B": "Don't count your chickens before they hatch ",
+        "C": "Curiosity Killed The Cat",
+        "D": "The Bigger They Are, The Harder They Fall"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "To come to nothing. A road to nowhere?",
+      "choices": {
+        "A": "Son of a Gun",
+        "B": "Best of both worlds",
+        "C": "Live High on the Hog",
+        "D": "Up a blind alley"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Everything that the situation or somebody or an organization can only give you. Also when you describe the whole range of something?",
+      "choices": {
+        "A": "Pull the plug",
+        "B": "The Whole Nine Yards",
+        "C": "A House Divided Against Itself Cannot Stand",
+        "D": "Lose Head"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Something exciting?",
+      "choices": {
+        "A": "Rule Of Thumb",
+        "B": "Wild and Woolly",
+        "C": "A Piece of Cake",
+        "D": "Start From Scratch"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When someone gives you a gift or something for free do not be ungrateful?",
+      "choices": {
+        "A": "It's One Thing After Another",
+        "B": "Idle Hands Are The Devil's Workshop",
+        "C": "Drastic Times Call For Drastic Measures",
+        "D": "Don't Look A Gift Horse In The Mouth"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Something overdone?",
+      "choices": {
+        "A": "On Pins And Needles",
+        "B": "Come Hell Or High Water",
+        "C": "Let Bygones Be Bygones",
+        "D": "Over the Top"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When you meet two goals with the use of one method?",
+      "choices": {
+        "A": "At the drop of a hat",
+        "B": "Live High on the Hog",
+        "C": "Josh (about)",
+        "D": "Kill two birds with one stone"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When somebody is in a frenzy and he/she does everything without thinking over it?",
+      "choices": {
+        "A": "Pig In A Poke",
+        "B": "Pick up your ears",
+        "C": "Like a chicken with its head cut off",
+        "D": "Drive someone up the wall"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you say something to someone and ask him/her to keep it in secret?",
+      "choices": {
+        "A": "A penny for your thoughts",
+        "B": "Eighty-Six",
+        "C": "Mum's the word",
+        "D": "Feeding Frenzy"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "A person whose abilities are unknown to the others but who can be a powerful rival?",
+      "choices": {
+        "A": "Scapegoat",
+        "B": "Be glad to see the back of",
+        "C": "Flea Market",
+        "D": "Dark Horse"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "It means that if there's a conflict and confrontations between members of a group it will soon fall apart?",
+      "choices": {
+        "A": "A House Divided Against Itself Cannot Stand",
+        "B": "On The Fence",
+        "C": "Graveyard Shift",
+        "D": "Smell A Rat"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When you ask somebody to wait, to be patient?",
+      "choices": {
+        "A": "A Fool And His Money Are Easily Parted",
+        "B": "An arm and a leg",
+        "C": "Add insult to injury",
+        "D": "Hold Your Horses"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "If we are strongly determined to do something we do it despite the difficulties and obstacles?",
+      "choices": {
+        "A": "Fuddy-duddy",
+        "B": "Put the Pedal to the metal",
+        "C": "Come Hell Or High Water",
+        "D": "Start From Scratch"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Work starting at midnight till the morning?",
+      "choices": {
+        "A": "Graveyard Shift",
+        "B": "New kid on the block",
+        "C": "The Best Of Both Worlds",
+        "D": "High Five"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When bad things happen one after another?",
+      "choices": {
+        "A": "Over the Top",
+        "B": "Your Guess Is As Good As Mine",
+        "C": "It's One Thing After Another",
+        "D": "Lose Head"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Refers to tasteful and delicious meal?",
+      "choices": {
+        "A": "Finger lickin' good",
+        "B": "Charley Horse",
+        "C": "Mum's the word",
+        "D": "New York Minute"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Something that you buy or get without having taken a look at it?",
+      "choices": {
+        "A": "Let Bygones Be Bygones",
+        "B": "Charley Horse",
+        "C": "Pig In A Poke",
+        "D": "Curiosity Killed The Cat"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When people or animals die or fall in large numbers?",
+      "choices": {
+        "A": "Dropping Like Flies",
+        "B": "Curiosity Killed The Cat",
+        "C": "The Last Straw",
+        "D": "Water Under The Bridge"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When you feel upset about the situation which occurred in the past and cannot be changed?",
+      "choices": {
+        "A": "Cry Over Spilt Milk",
+        "B": "Go to Hell in a Handbasket",
+        "C": "Don't Look A Gift Horse In The Mouth",
+        "D": "It Takes Two To Tango "
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When you do more and try harder to reach your goal?",
+      "choices": {
+        "A": "Knee Jerk Reaction",
+        "B": "Put a sock in it",
+        "C": "A Leopard Can't Change His Spots",
+        "D": "Go The Extra Mile"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Something unofficial. Something that you do not want to be published or to be known to everyone?",
+      "choices": {
+        "A": "It's A Small World",
+        "B": "Drive someone up the wall",
+        "C": "Off the Record",
+        "D": "Know the Ropes "
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you do or say something exactly right and appropriate at the moment?",
+      "choices": {
+        "A": "Pipe Down",
+        "B": "Drastic Times Call For Drastic Measures",
+        "C": "Hit The Nail on the Head",
+        "D": "Its Anyone's Call"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "To waste time. Also, to avoid answering the question?",
+      "choices": {
+        "A": "Out On A Limb",
+        "B": "Beat around the bush",
+        "C": "Raining Cats and Dogs",
+        "D": "Pull the plug"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When you name somebody or something last in the list it doesn't mean that this person or thing is the least important?",
+      "choices": {
+        "A": "Rome Was Not Built In One Day",
+        "B": "Can't Judge a Book by its Cover",
+        "C": "Beat around the bush",
+        "D": "Last but not least"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To make somebody drunk?",
+      "choices": {
+        "A": "When Pigs Fly ",
+        "B": "Like a chicken with its head cut off",
+        "C": "liquor someone up",
+        "D": "Dropping Like Flies"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When the event or the show is over?",
+      "choices": {
+        "A": "Rule Of Thumb",
+        "B": "Elvis has left the building",
+        "C": "Barking up the wrong tree",
+        "D": "Green Room"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When several people have the same idea or opinion?",
+      "choices": {
+        "A": "Hit The Nail on the Head",
+        "B": "All Bark And No Bite",
+        "C": "Great Minds Think Alike",
+        "D": "Burn the midnight oil"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When something includes everything (both necessary or unnecessary). Also when someone takes or buys everything (both necessary or unnecessary)",
+      "choices": {
+        "A": "Every Cloud Has A Silver Lining",
+        "B": "Everything But The Kitchen Sink",
+        "C": "Kill two birds with one stone",
+        "D": "Have an Axe to Grind"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Intense attack on someone by the media",
+      "choices": {
+        "A": "Feeding Frenzy",
+        "B": "Pull the plug",
+        "C": "Smell A Rat",
+        "D": "Kill two birds with one stone"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When you got used to something new",
+      "choices": {
+        "A": "Devil's Advocate",
+        "B": "At the drop of a hat",
+        "C": "Find Your Feet",
+        "D": "Rise and Shine"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Something extraordinary, unusual. Can be used both in positive and negative meanings",
+      "choices": {
+        "A": "Doozy",
+        "B": "Don't count your chickens before they hatch",
+        "C": "Elvis has left the building",
+        "D": "A Slap on the Wrist"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When you ignore something and pretend that you do not see it",
+      "choices": {
+        "A": "Finger lickin' good",
+        "B": "Rain check",
+        "C": "Foam at the Mouth",
+        "D": "Turn A Blind Eye"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Used for something achieved",
+      "choices": {
+        "A": "Raining Cats and Dogs",
+        "B": "A Bird In The Hand Is Worth Two In The Bush",
+        "C": "In The Bag",
+        "D": "Keep your chin up"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you do not want to speak about things which happened in the past because they were unpleasant. Also, it can be used when it is better not to talk about something because it may cause troubles",
+      "choices": {
+        "A": "Have an Axe to Grind",
+        "B": "Let Sleeping Dogs Lie",
+        "C": "You Can't Take it With You",
+        "D": "Excuse my French"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "A human being A relative",
+      "choices": {
+        "A": "Every Cloud Has A Silver Lining",
+        "B": "Every Cloud Has A Silver Lining",
+        "C": "Flesh and Blood",
+        "D": "When It Rains, It Pours"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Leaving without paying",
+      "choices": {
+        "A": "A hot potato",
+        "B": "Go Down Like A Lead Balloon",
+        "C": "Eighty-Six",
+        "D": "Scot-free"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To reveal your feelings and emotions",
+      "choices": {
+        "A": "Out On The Town",
+        "B": "Dead Ringer",
+        "C": "A Penny Saved Is A Penny Earned",
+        "D": "Wear Your Heart On Your Sleeve"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "A person who doesn't believe anything without evidence. A sceptic.",
+      "choices": {
+        "A": "Best of both worlds",
+        "B": "Without A Doubt",
+        "C": "A Doubting Thomas",
+        "D": "Rome Was Not Built In One Day"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you want to highlight the importance of eating healthy food instead of junk food",
+      "choices": {
+        "A": "You Are What You Eat",
+        "B": "Rain check",
+        "C": "Best thing since sliced bread",
+        "D": "Bite off more than you can chew"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When several people have the same problem",
+      "choices": {
+        "A": "Tie the knot",
+        "B": "Ball is in your court",
+        "C": "Put a sock in it",
+        "D": "All In The Same Boat"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When several people think in a similar way",
+      "choices": {
+        "A": "Go The Extra Mile",
+        "B": "Rome Was Not Built In One Day",
+        "C": "On The Same Page",
+        "D": "Hit The Sack"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When a player in any sport game scores three goals during one game",
+      "choices": {
+        "A": "liquor someone up",
+        "B": "Hat Trick",
+        "C": "Rome Was Not Built In One Day",
+        "D": "Out On A Limb"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When someone is ordered to leave a place. Also, to be fired from a job",
+      "choices": {
+        "A": "Best thing since sliced bread",
+        "B": "Without A Doubt",
+        "C": "Get Your Walking Papers",
+        "D": "Smell A Rat"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "A process when certain ethnic groups are departed, eliminated or murdered",
+      "choices": {
+        "A": "liquor someone up",
+        "B": "Ethnic Cleansing",
+        "C": "Its Anyone's Call",
+        "D": "Hocus Pocus"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "To go to bed",
+      "choices": {
+        "A": "Not Playing With a Full Deck",
+        "B": "No Room to Swing a Cat",
+        "C": "Hit The Hay",
+        "D": "Pull the plug"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "You use this idiom when you can't accept an invitation. This means that you ask to give you an opportunity to be invited on another date.",
+      "choices": {
+        "A": "A Picture Paints a Thousand Words",
+        "B": "Can't Cut The Mustard",
+        "C": "Rain check",
+        "D": "A House Divided Against Itself Cannot Stand"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Immediately",
+      "choices": {
+        "A": "At the drop of a hat",
+        "B": "Tie the knot",
+        "C": "Charley Horse",
+        "D": "Wild and Woolly"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Small amount",
+      "choices": {
+        "A": "Foam at the Mouth",
+        "B": "Dropping Like Flies",
+        "C": "Don't count your chickens before they hatch",
+        "D": "A Drop in the Bucket"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Something spoken or written that you can't understand",
+      "choices": {
+        "A": "A Chip On Your Shoulder",
+        "B": "Feeding Frenzy",
+        "C": "Off On The Wrong Foot",
+        "D": "Mumbo Jumbo"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When you have nothing to do in your life (can't find any activity) you will get into trouble - you will likely do things which you don't really need to do. It is used especially in cases when somebody becomes a criminal",
+      "choices": {
+        "A": "Dog Days of Summer",
+        "B": "Idle Hands Are The Devil's Workshop",
+        "C": "Dark Horse",
+        "D": "Spitting Image"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "A rehearsal",
+      "choices": {
+        "A": "Dry Run",
+        "B": "Don't count your chickens before they hatch",
+        "C": "To Make A Long Story Short",
+        "D": "Go Down Like A Lead Balloon"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To go to bed",
+      "choices": {
+        "A": "Over the Top",
+        "B": "Hit The Sack",
+        "C": "Hit The Nail on the Head",
+        "D": "Best of both worlds"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "A cup of coffee",
+      "choices": {
+        "A": "Get Down to Brass Tacks",
+        "B": "Cup Of Joe",
+        "C": "Raining Cats and Dogs",
+        "D": "Full Monty"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Something ordinary and common.",
+      "choices": {
+        "A": "A Dime A Dozen",
+        "B": "A Toss-Up",
+        "C": "You Can't Judge A Book By Its Cover",
+        "D": "Good Samaritan"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When somebody works or studies late at night",
+      "choices": {
+        "A": "Doozy",
+        "B": "Spitting Image",
+        "C": "Burn the midnight oil",
+        "D": "Cup Of Joe"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "It is not a good idea to count on something until you have it",
+      "choices": {
+        "A": "Don't count your chickens before they hatch",
+        "B": "Dark Horse",
+        "C": "Go Out On A Limb",
+        "D": "Field Day"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "An exclamation when you are extremely surprised. Also, a name for a worthless person. Or otherwise, you give this name for a person who did something extraordinary good or has extraordinary abilities (BE ATTENTIVE: SLANG! USED ONLY IN SPOKEN LANGUAGE!)",
+      "choices": {
+        "A": "Come Hell Or High Water",
+        "B": "Live High on the Hog",
+        "C": "Scapegoat",
+        "D": "Son of a Gun"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When some situation seems bad at first but finally it ends with something positive.",
+      "choices": {
+        "A": "New kid on the block",
+        "B": "Blessing in disguise",
+        "C": "No Dice",
+        "D": "Actions speak louder than words"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When you do something and realize that it will take a long time to finish it",
+      "choices": {
+        "A": "Practice Makes Perfect",
+        "B": "Don't count your chickens before they hatch",
+        "C": "Rome Was Not Built In One Day",
+        "D": "Full Monty"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "To be disappointed with something that occurred in the past.",
+      "choices": {
+        "A": "Flea Market",
+        "B": "Beat around the bush",
+        "C": "Full Monty",
+        "D": "A Chip On Your Shoulder"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you ask people for support or help but actually they are unnecessary for you.",
+      "choices": {
+        "A": "Pick up your ears",
+        "B": "Dead Ringer",
+        "C": "Cry Wolf",
+        "D": "New York Minute"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "To tell something avoiding details and long narration",
+      "choices": {
+        "A": "To Make A Long Story Short",
+        "B": "Kick The Bucket",
+        "C": "Raining Cats and Dogs",
+        "D": "A Dime A Dozen"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To overeat",
+      "choices": {
+        "A": "Pig Out on something",
+        "B": "Can't Judge a Book by its Cover",
+        "C": "Off the Record",
+        "D": "Last but not least"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To be left without support",
+      "choices": {
+        "A": "Find Your Feet",
+        "B": "Out On A Limb",
+        "C": "Turn A Blind Eye",
+        "D": "The Last Straw"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "To evade the responsibility",
+      "choices": {
+        "A": "A Fool And His Money Are Easily Parted",
+        "B": "Over My Dead Body",
+        "C": "Drive someone up the wall",
+        "D": "Pass The Buck"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "A light punishment",
+      "choices": {
+        "A": "Excuse my French",
+        "B": "The Last Straw",
+        "C": "A Slap on the Wrist",
+        "D": "Drive someone up the wall"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you accidentally meet a person you know in a crowded place or somewhere you do not expect him/her to meet. Also when you discuss something with somebody and discover that you both know the same person",
+      "choices": {
+        "A": "A Picture Paints a Thousand Words",
+        "B": "Go to Hell in a Handbasket",
+        "C": "When Pigs Fly",
+        "D": "It's A Small World"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When something is becoming worse and worse",
+      "choices": {
+        "A": "Pass The Buck",
+        "B": "Go to Hell in a Handbasket",
+        "C": "A Penny Saved Is A Penny Earned",
+        "D": "Up a blind alley"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When the ball is in your court it means it's your turn to move or react",
+      "choices": {
+        "A": "The Ball Is In Your Court",
+        "B": "Use Your Loaf",
+        "C": "Sick As A Dog",
+        "D": "Rain check"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "A person who is very conservative and old-fashioned",
+      "choices": {
+        "A": "Fuddy-duddy",
+        "B": "Head Over Heels in Love",
+        "C": "Queer somebody's pitch",
+        "D": "Run out of steam"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "You should know how to do the task properly",
+      "choices": {
+        "A": "Know the Ropes",
+        "B": "A Leopard Can't Change His Spots",
+        "C": "Make No Bones About",
+        "D": "Every Cloud Has A Silver Lining"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Something that happened before can't be undone",
+      "choices": {
+        "A": "Van Gogh's ear for music",
+        "B": "Ivy League",
+        "C": "Water Under The Bridge",
+        "D": "Kick The Bucket"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you free yourself from obligation or blame. Also, it can mean 'crazy'",
+      "choices": {
+        "A": "Fuddy-duddy",
+        "B": "New kid on the block",
+        "C": "Off The Hook",
+        "D": "Go The Extra Mile"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "You can't change what had been done before, so just keep living. Also: to forgive somebody for something that he/she did to you in the past",
+      "choices": {
+        "A": "Kitty-corner",
+        "B": "Let Bygones Be Bygones",
+        "C": "Ivy League",
+        "D": "When Pigs Fly"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When you advise somebody to think twice before he/she does something",
+      "choices": {
+        "A": "Barking up the wrong tree",
+        "B": "Full Monty",
+        "C": "Use Your Loaf",
+        "D": "Get Down to Brass Tacks"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Used to describe something easy",
+      "choices": {
+        "A": "It's a small world",
+        "B": "a piece of cake",
+        "C": "Van Gogh's ear for music",
+        "D": "give somebody the slip"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "A final trouble that makes you lose temper or react immediately",
+      "choices": {
+        "A": "Off The Hook",
+        "B": "Everything But The Kitchen Sink",
+        "C": "Cut to the Chase",
+        "D": "The Last Straw"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "An exact duplicate?",
+      "choices": {
+        "A": "Can't Judge a Book by its Cover",
+        "B": "Doozy",
+        "C": "Dead Ringer",
+        "D": "Go Out On A Limb"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When someone is pleased to see someone's failure?",
+      "choices": {
+        "A": "Be glad to see the back of",
+        "B": "A penny for your thoughts",
+        "C": "A Dime A Dozen",
+        "D": "Pick up your ears"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To listen to somebody attentively and carefully?",
+      "choices": {
+        "A": "Add insult to injury",
+        "B": "Lend an Ear",
+        "C": "You Can't Judge A Book By Its Cover",
+        "D": "A Fool And His Money Are Easily Parted"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "It is your turn to act?",
+      "choices": {
+        "A": "Cut to the Chase",
+        "B": "Ball is in your court",
+        "C": "Dry Run",
+        "D": "New York Minute"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "A person who is a treasure for somebody?",
+      "choices": {
+        "A": "Make No Bones About",
+        "B": "Spitting Image",
+        "C": "Apple of My Eye",
+        "D": "Green Room"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you ask someone to become quiet in a rude manner: to shut up?",
+      "choices": {
+        "A": "Pipe Down",
+        "B": "Sixth Sense",
+        "C": "On The Same Page",
+        "D": "In The Bag"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To get rid of something, to cancel something?",
+      "choices": {
+        "A": "Eighty-Six",
+        "B": "Be glad to see the back of",
+        "C": "Idle Hands Are The Devil's Workshop",
+        "D": "A Fool And His Money Are Easily Parted"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "You 'knock on wood' in order to avoid misfortune?",
+      "choices": {
+        "A": "Run out of steam",
+        "B": "Long in the Tooth ",
+        "C": "Knock On Wood",
+        "D": "Beat around the bush"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When something bad happens at first we do not see that there are also good points in the situation?",
+      "choices": {
+        "A": "A Blessing In Disguise",
+        "B": "Full Monty",
+        "C": "You Are What You Eat",
+        "D": "A Penny Saved Is A Penny Earned"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To skip unnecessary details and get to the point?",
+      "choices": {
+        "A": "Cut to the Chase",
+        "B": "On The Same Page",
+        "C": "Son of a Gun",
+        "D": "Til the cows come home"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To be very sick. Very often it refers to problems with the stomach?",
+      "choices": {
+        "A": "Give somebody The Slip",
+        "B": "Kick The Bucket",
+        "C": "Sick As A Dog",
+        "D": "Feeding Frenzy"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "You can't judge people according to their appearance?",
+      "choices": {
+        "A": "A Leopard Can't Change His Spots",
+        "B": "Can't Judge a Book by its Cover",
+        "C": "Keep body and soul together",
+        "D": "Tie the knot"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "If you do something the third time you will finally get the result, it will work?",
+      "choices": {
+        "A": "Wine and Dine",
+        "B": "Fools' Gold",
+        "C": "Third time's the charm",
+        "D": "A Blessing In Disguise"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "To make someone angry or bored?",
+      "choices": {
+        "A": "Drive someone up the wall",
+        "B": "Actions speak louder than words",
+        "C": "Smell Fishy",
+        "D": "Variety Is The Spice Of Life"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To be ill. Also, to feel bad because of hangover?",
+      "choices": {
+        "A": "Eighty-Six",
+        "B": "Raining Cats and Dogs",
+        "C": "Put a sock in it",
+        "D": "Under the weather"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "A lot of money?",
+      "choices": {
+        "A": "An arm and a leg",
+        "B": "The Whole Nine Yards",
+        "C": "Ivy league",
+        "D": "Pull someone's leg"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "The amount of money that somebody saves for something important?",
+      "choices": {
+        "A": "Cut to the Chase",
+        "B": "A Drop in the Bucket",
+        "C": "Mum's the word",
+        "D": "Nest Egg"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When somebody has an opportunity to get the best out of two different situations?",
+      "choices": {
+        "A": "Best of both worlds",
+        "B": "Apple of My Eye",
+        "C": "Smell Fishy",
+        "D": "Idle Hands Are The Devil's Workshop"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "A very rude and impolite sign when someone rises his/her middle finger towards someone else?",
+      "choices": {
+        "A": "It's A Small World",
+        "B": "Curiosity Killed The Cat",
+        "C": "Back to the drawing board",
+        "D": "Flip The Bird"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When you say something clearly, directly and frankly. Also without paying attention to someone's feelings?",
+      "choices": {
+        "A": "Hit The Hay",
+        "B": "The Whole Nine Yards",
+        "C": "Tongue-in-cheek",
+        "D": "Make No Bones About"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To be totally wrong?",
+      "choices": {
+        "A": "Off the Record",
+        "B": "The Best Of Both Worlds",
+        "C": "Hit The Nail on the Head",
+        "D": "Barking up the wrong tree"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To be in love with somebody?",
+      "choices": {
+        "A": "The Whole Nine Yards",
+        "B": "liquor someone up",
+        "C": "Head Over Heels in Love",
+        "D": "Give somebody The Slip"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When someone is doing something that seems crazy or strange to everyone but the result of his/her activity impresses everyone?",
+      "choices": {
+        "A": "Method in someon's madness",
+        "B": "Flesh and blood",
+        "C": "Finger lickin' good",
+        "D": "Put a sock in it"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "This phrase refers to a group of prestigious universities: Harvard, Yale, Princeton, Columbia, Dartmouth, Cornell, Brown, and the University of Pennsylvania?",
+      "choices": {
+        "A": "Ivy League",
+        "B": "Rome Was Not Built In One Day",
+        "C": "New York Minute",
+        "D": "Elvis has left the building"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When you suspect that something went wrong?",
+      "choices": {
+        "A": "Water Under The Bridge",
+        "B": "Smell A Rat",
+        "C": "Finger lickin' good",
+        "D": "Go Out On A Limb"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "A place where different used goods are sold?",
+      "choices": {
+        "A": "A Toss-Up",
+        "B": "Water Under The Bridge",
+        "C": "Flea Market",
+        "D": "Zero Tolerance"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "To rain heavily?",
+      "choices": {
+        "A": "Let Sleeping Dogs Lie",
+        "B": "Dry Run",
+        "C": "Raining Cats and Dogs",
+        "D": "Loose Cannon"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "We should stay optimistic despite hard times and obstacles because all difficulties will finally come to an end and everything will be alright?",
+      "choices": {
+        "A": "A Drop in the Bucket",
+        "B": "All In The Same Boat",
+        "C": "Beat around the bush",
+        "D": "Every Cloud Has A Silver Lining"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "when we hope that something will happen the way we want it?",
+      "choices": {
+        "A": "Off the hook",
+        "B": "Method in someone's madness",
+        "C": "Cross your fingers",
+        "D": "Great minds think alike"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Fools spend money easily?",
+      "choices": {
+        "A": "A Fool And His Money Are Easily Parted",
+        "B": "In The Buff",
+        "C": "The Bigger They Are, The Harder They Fall",
+        "D": "Up a blind alley"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When someone refuses to change his/her ways of doing something?",
+      "choices": {
+        "A": "Fixed In Your Ways",
+        "B": "The Last Straw",
+        "C": "Raining Cats and Dogs",
+        "D": "A Slap on the Wrist"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Naked?",
+      "choices": {
+        "A": "In The Buff",
+        "B": "Fixed In Your Ways",
+        "C": "On Pins And Needles",
+        "D": "Scot-free"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When somebody reacts overemotionally to the circumstances?",
+      "choices": {
+        "A": "Knee Jerk Reaction",
+        "B": "Knock On Wood",
+        "C": "Good Samaritan",
+        "D": "Put a sock in it"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To show no tolerance to some things?",
+      "choices": {
+        "A": "Zero Tolerance",
+        "B": "The Ball Is In Your Court",
+        "C": "Know the Ropes",
+        "D": "Third time's the charm"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When you realize that something will never occur?",
+      "choices": {
+        "A": "When Pigs Fly ",
+        "B": "Put a sock in it",
+        "C": "The Best Of Both Worlds",
+        "D": "Smell A Rat"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "A newcomer, a novice?",
+      "choices": {
+        "A": "Ethnic Cleansing",
+        "B": "New York Minute",
+        "C": "New kid on the block",
+        "D": "A Drop in the Bucket"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "In a hurry. When you work against time?",
+      "choices": {
+        "A": "From Rags To Riches",
+        "B": "Its Anyone's Call",
+        "C": "Come Hell Or High Water",
+        "D": "Against The Clock"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Extreme circumstances and situations require extreme solutions?",
+      "choices": {
+        "A": "Get Down to Brass Tacks",
+        "B": "Cut to the Chase",
+        "C": "Hocus Pocus",
+        "D": "Drastic Times Call For Drastic Measures"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To focus on the essentials?",
+      "choices": {
+        "A": "Up a blind alley",
+        "B": "Hit The Books",
+        "C": "Get Down to Brass Tacks",
+        "D": "Eighty-Six"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When something unimportant takes role of a thing of great importance?",
+      "choices": {
+        "A": "At the drop of a hat",
+        "B": "Great Minds Think Alike",
+        "C": "Wag the Dog",
+        "D": "Flash In The Pan"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Something given in addition to something already good?",
+      "choices": {
+        "A": "Its Anyone's Call",
+        "B": "Zero Tolerance",
+        "C": "As High As A Kite",
+        "D": "Icing On The Cake"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To escape from somebody?",
+      "choices": {
+        "A": "Give somebody the slip",
+        "B": "Hold your horses ",
+        "C": "No room to swing a cat",
+        "D": "Kitty-corner"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When you start something having nothing at all?",
+      "choices": {
+        "A": "Cry Over Spilt Milk",
+        "B": "Start From Scratch",
+        "C": "Van Gogh's ear for music",
+        "D": "A Doubting Thomas"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "For situations when something (good or bad) happens more than once?",
+      "choices": {
+        "A": "Put the Pedal to the metal",
+        "B": "Against The Clock",
+        "C": "Dark Horse",
+        "D": "When It Rains, It Pours"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "A situation when you have to do something that you do not want to but suddenly something happens and rescues you from doing it?",
+      "choices": {
+        "A": "On The Fence",
+        "B": "Saved By The Bell",
+        "C": "Drastic Times Call For Drastic Measures",
+        "D": "Scot-free"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When you encourage somebody who is in a bad mood or has a trouble?",
+      "choices": {
+        "A": "Wine and Dine",
+        "B": "Get Your Walking Papers ",
+        "C": "Foam at the Mouth",
+        "D": "Keep your chin up"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "It means that it is more important and wiser to save money rather than to spend it?",
+      "choices": {
+        "A": "A Penny Saved Is A Penny Earned",
+        "B": "Start From Scratch",
+        "C": "Kick The Bucket",
+        "D": "A Toss-Up"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Something useless?",
+      "choices": {
+        "A": "Long in the Tooth ",
+        "B": "Hit The Hay",
+        "C": "No Dice",
+        "D": "Cry Over Spilt Milk"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When a person has power, influence, higher position in society or a lot of money it is difficult for him/her to lose and to accept the fall?",
+      "choices": {
+        "A": "Off the Record",
+        "B": "New kid on the block",
+        "C": "A Fool And His Money Are Easily Parted",
+        "D": "The Bigger They Are, The Harder They Fall"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To watch over something or somebody with extreme attention and care?",
+      "choices": {
+        "A": "Keep An Eye On",
+        "B": "Elvis has left the building",
+        "C": "Not Playing With a Full Deck",
+        "D": "Burn the midnight oil"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Someone who you think is very stupid?",
+      "choices": {
+        "A": "Out Of The Blue",
+        "B": "At the drop of a hat",
+        "C": "Go For Broke",
+        "D": "Not Playing With a Full Deck"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When someone drinks a lot of alcohol?",
+      "choices": {
+        "A": "Zero Tolerance",
+        "B": "Drink like a fish ",
+        "C": "A penny for your thoughts",
+        "D": "Like a chicken with its head cut off"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "It is very difficult for a person to change his/her manners, character, way of thinking?",
+      "choices": {
+        "A": "A Leopard Can't Change His Spots",
+        "B": "Can't Judge a Book by its Cover",
+        "C": "Loose Cannon",
+        "D": "A Fool And His Money Are Easily Parted"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When everyone has the same opportunities and chances?",
+      "choices": {
+        "A": "Sixth Sense",
+        "B": "Level playing field",
+        "C": "Smell Fishy",
+        "D": "Water Under The Bridge"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "A person who pretends to have an opposed opinion in order to involve people to the detailed discussion and thorough examination of any issue?",
+      "choices": {
+        "A": "Flesh and Blood",
+        "B": "Devil's Advocate",
+        "C": "Method In someone's Madness",
+        "D": "Apple of My Eye"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "A contest or competition (or any situation which refers to rivalry) in which it is difficult to predict who will be the winner?",
+      "choices": {
+        "A": "Cry Over Spilt Milk",
+        "B": "Its Anyone's Call",
+        "C": "Dropping Like Flies",
+        "D": "Kitty-corner"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "To be suspicious?",
+      "choices": {
+        "A": "To Make A Long Story Short",
+        "B": "A Bird In The Hand Is Worth Two In The Bush",
+        "C": "Keep your chin up ",
+        "D": "Smell Fishy"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Pleasant and enjoyable time, opportunity, circumstances, activity, etc.?",
+      "choices": {
+        "A": "Field Day",
+        "B": "Keep your chin up ",
+        "C": "Hit The Hay",
+        "D": "Know the Ropes "
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When there is everything we need and even more. Or it can be used in the negative meaning: when there is absolutely nothing we need?",
+      "choices": {
+        "A": "Mum's the word",
+        "B": "Curiosity Killed The Cat",
+        "C": "Pick up your ears",
+        "D": "Full Monty"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To be extremely emotional about something?",
+      "choices": {
+        "A": "Lose Head",
+        "B": "Green Room",
+        "C": "Head Over Heels in Love",
+        "D": "Go Down Like A Lead Balloon"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When two people strongly resemble each other?",
+      "choices": {
+        "A": "Hat Trick",
+        "B": "Apple of My Eye",
+        "C": "Spitting Image",
+        "D": "Hocus Pocus"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Cramp in a leg or an arm?",
+      "choices": {
+        "A": "Out Of The Blue",
+        "B": "Actions speak louder than words",
+        "C": "Mumbo Jumbo",
+        "D": "Charley Horse"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When you slap someone's palm and he/she does the same in order to greet each other?",
+      "choices": {
+        "A": "You Are What You Eat",
+        "B": "Off the Record",
+        "C": "Practice Makes Perfect",
+        "D": "High Five"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Life becomes more interesting if you always try something new, get new experience?",
+      "choices": {
+        "A": "Lose Head",
+        "B": "On The Fence",
+        "C": "Knee Jerk Reaction",
+        "D": "Variety Is The Spice Of Life"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To study hard?",
+      "choices": {
+        "A": "Hit The Books",
+        "B": "Pipe Down",
+        "C": "Dark Horse",
+        "D": "Kill two birds with one stone"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Something undecided?",
+      "choices": {
+        "A": "Southpaw",
+        "B": "On The Fence",
+        "C": "Make No Bones About",
+        "D": "Hit The Books"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "A place where vagrants and homeless dwell?",
+      "choices": {
+        "A": "Keep your chin up ",
+        "B": "Skid Row",
+        "C": "Flip The Bird",
+        "D": "Cut to the Chase"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Sometimes there's a situation when two or more things happen to be equal?",
+      "choices": {
+        "A": "Cross Your Fingers",
+        "B": "Flash In The Pan",
+        "C": "A Toss-Up",
+        "D": "Under the weather"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Someone who is out of control and this situation may cause troubles?",
+      "choices": {
+        "A": "Dead Ringer",
+        "B": "Make No Bones About",
+        "C": "Loose Cannon",
+        "D": "In The Heat Of The Moment"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Insincere?",
+      "choices": {
+        "A": "Long in the Tooth ",
+        "B": "Rain check",
+        "C": "From Rags To Riches",
+        "D": "Tongue-in-cheek"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To ruin someone's chances or efforts?",
+      "choices": {
+        "A": "You Are What You Eat",
+        "B": "Queer someone's pitch",
+        "C": "A Fool And His Money Are Easily Parted",
+        "D": "Hit The Hay"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "And ___________ , I’d like to present a book called «The theory of chaos» written by our dear friend Charlie Brown.",
+      "choices": {
+        "A": "piping down",
+        "B": "hitting the sack",
+        "C": "last but not least",
+        "D": "crying wolf"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Brooke has already been in a project for a couple of months but she still ______________ . I think we should make a decision on her staying in a team.",
+      "choices": {
+        "A": "holds her horses",
+        "B": "hits the hay",
+        "C": "lives high on the hog",
+        "D": "can’t cut the mustard"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "If you give me the chance I’ll complete the task in _______________ .",
+      "choices": {
+        "A": "a mumbo-jumbo",
+        "B": "a New York minute",
+        "C": "a loose cannon",
+        "D": "a fuddy-duddy"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "It is a real ____________________ over him. Reporters and photographers follow him almost 24/7.",
+      "choices": {
+        "A": "foam at the mouth",
+        "B": "fool’s gold",
+        "C": "feeding frenzy",
+        "D": "green room"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "I can’t say anything about Eaton, but I think he’s ____________ . You should beware of him.",
+      "choices": {
+        "A": "a dark horse",
+        "B": "a mumbo-jumbo",
+        "C": "a fuddy-duddy",
+        "D": "a New York minute"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Harold, __________ the contract! We can no longer afford their service.",
+      "choices": {
+        "A": "eighty-six",
+        "B": "off the hook",
+        "C": "dry run",
+        "D": "no dice"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "I earn enough money but I think I could do much more. However, it's a great risk to look for a better job nowadays. So, ____________________ .",
+      "choices": {
+        "A": "a drop in a bucket",
+        "B": "a fool and his money are easily parted",
+        "C": "a leopard can’t change his spots",
+        "D": "a bird in the hand is worth two in the bush"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Little Bobby is _________ for his elder brother.",
+      "choices": {
+        "A": "a dark horse",
+        "B": "a dead ringer",
+        "C": "a loose cannon",
+        "D": "a fuddy-duddy"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "So, when ________________ , it’s time to discuss celebrities’ dresses, successes and failures.",
+      "choices": {
+        "A": "it takes two to tango",
+        "B": "great minds think alike",
+        "C": "Elvis has left the building",
+        "D": "practice makes perfect"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "No one likes to get ______________ . So, let’s work hard to establish good relations.",
+      "choices": {
+        "A": "off on the wrong foot",
+        "B": "out of the blue",
+        "C": "off the hook",
+        "D": "on the same page"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Ben got ___________ when they had finally found a real murderer.",
+      "choices": {
+        "A": "off the record",
+        "B": "over the top",
+        "C": "off the hook",
+        "D": "on the fence"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "A person who operates mostly with the left hand",
+      "choices": {
+        "A": "Tongue-in-cheek",
+        "B": "All Bark And No Bite",
+        "C": "Your Guess Is As Good As Mine",
+        "D": "Southpaw"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Start something from the very beginning",
+      "choices": {
+        "A": "Icing On The Cake",
+        "B": "Green Room",
+        "C": "Back to the drawing board",
+        "D": "The Whole Nine Yards"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you ask someone to be attentive to what you are saying",
+      "choices": {
+        "A": "Sixth Sense",
+        "B": "Flea Market",
+        "C": "When Pigs Fly ",
+        "D": "Pick up your ears"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When you do or say something that differs from what other people do or say",
+      "choices": {
+        "A": "A Leopard Can't Change His Spots",
+        "B": "Go Out On A Limb",
+        "C": "Out Of The Blue",
+        "D": "Rain check"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When a group of people is involved into some situation (mostly negative), they all take care of it and are responsible for the consequences",
+      "choices": {
+        "A": "It Takes Two To Tango",
+        "B": "Doozy ",
+        "C": "Practice Makes Perfect",
+        "D": "Field Day"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To entertain someone by taking them to expensive places such as restaurants, cafes, clubs, etc.",
+      "choices": {
+        "A": "Flea Market",
+        "B": "Hit The Sack ",
+        "C": "Out On A Limb",
+        "D": "Wine and Dine"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When a situation becomes worse. Also, to make someone already angry get angrier",
+      "choices": {
+        "A": "Add Fuel To The Fire",
+        "B": "Scot-free",
+        "C": "Til the cows come home",
+        "D": "All Bark And No Bite"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When something happens unexpectedly",
+      "choices": {
+        "A": "Out Of The Blue",
+        "B": "Eighty-Six",
+        "C": "You Are What You Eat",
+        "D": "Don't count your chickens before they hatch "
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When someone sings out of tune",
+      "choices": {
+        "A": "You Are What You Eat",
+        "B": "Josh (about)",
+        "C": "Graveyard Shift",
+        "D": "Van Gogh's ear for music"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "When people do not like what you say or do ",
+      "choices": {
+        "A": "In Like Flynn",
+        "B": "Go Down Like A Lead Balloon",
+        "C": "Go The Extra Mile",
+        "D": "Rise and Shine"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "To exert your efforts",
+      "choices": {
+        "A": "A Piece of Cake",
+        "B": "liquor someone up",
+        "C": "Put the Pedal to the metal",
+        "D": "Dead Ringer"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When someone, who was once very poor, becomes wealthy",
+      "choices": {
+        "A": "From Rags To Riches",
+        "B": "Head Over Heels in Love",
+        "C": "Doozy ",
+        "D": "Son of a Gun"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Actions are more significant than words",
+      "choices": {
+        "A": "Blessing in disguise",
+        "B": "Flea Market",
+        "C": "Apple of My Eye",
+        "D": "Actions speak louder than words"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Any natural mineral that can be mistaken for gold",
+      "choices": {
+        "A": "Dry Run",
+        "B": "All In The Same Boat",
+        "C": "Fools' Gold",
+        "D": "Pig Out on something"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Do not concentrate all your efforts and resources on one thing in order not to lose everything at once",
+      "choices": {
+        "A": "Don't Put All Your Eggs In One Basket",
+        "B": "Burn the midnight oil",
+        "C": "Finger lickin' good",
+        "D": "Southpaw"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When you practice a lot you become more skillful",
+      "choices": {
+        "A": "Ethnic Cleansing",
+        "B": "Go The Extra Mile",
+        "C": "Practice Makes Perfect",
+        "D": "Knock On Wood"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "To have advantages of two different things at the same time",
+      "choices": {
+        "A": "Cut to the Chase",
+        "B": "The Best Of Both Worlds",
+        "C": "Wild and Woolly",
+        "D": "A Piece of Cake"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "To feel excited. Also, to feel excited because of being drunk",
+      "choices": {
+        "A": "Knee Jerk Reaction",
+        "B": "Ivy League",
+        "C": "As High As A Kite",
+        "D": "Wine and Dine"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "To be certain about something",
+      "choices": {
+        "A": "Cock and Bull Story",
+        "B": "Without A Doubt",
+        "C": "As High As A Kite",
+        "D": "To Make A Long Story Short"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "A very short period of time",
+      "choices": {
+        "A": "High Five",
+        "B": "Put the Pedal to the metal",
+        "C": "Apple of My Eye",
+        "D": "New York Minute"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "A person who is not guilty but someone else makes him/her take the blame",
+      "choices": {
+        "A": "Scapegoat",
+        "B": "Off The Hook",
+        "C": "Pull someone's Leg",
+        "D": "Pull the plug"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When someone's secret becomes known to everyone",
+      "choices": {
+        "A": "Mum's the word",
+        "B": "Run out of steam",
+        "C": "Let The Cat Out Of The Bag",
+        "D": "Be glad to see the back of"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "A special place to rest for performers and actors",
+      "choices": {
+        "A": "Great Minds Think Alike",
+        "B": "Get Your Walking Papers ",
+        "C": "Dog Days of Summer",
+        "D": "Green Room"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To die",
+      "choices": {
+        "A": "Kick The Bucket",
+        "B": "Go Out On A Limb",
+        "C": "Dropping Like Flies",
+        "D": "A hot potato"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "When you have a lot of money and live in comfort",
+      "choices": {
+        "A": "Pipe Down",
+        "B": "Last but not least",
+        "C": "Live High on the Hog",
+        "D": "Dead Ringer"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you are extremely nervous waiting for something",
+      "choices": {
+        "A": "Cry Over Spilt Milk",
+        "B": "Hocus Pocus",
+        "C": "Dog Days of Summer",
+        "D": "On Pins And Needles"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "An emotional expression when somebody wants to prevent something that someone else wants to do",
+      "choices": {
+        "A": "Over My Dead Body",
+        "B": "Method In someone's Madness",
+        "C": "A penny for your thoughts",
+        "D": "Scot-free"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To reduce or stop the activity",
+      "choices": {
+        "A": "A Piece of Cake",
+        "B": "Pull the plug",
+        "C": "Loose Cannon",
+        "D": "Don't Put All Your Eggs In One Basket"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When you have the ability to predict or feel something that is not perceptible by senses which everyone has: sight, hearing, touch, taste, smell",
+      "choices": {
+        "A": "Sixth Sense",
+        "B": "Finger lickin' good",
+        "C": "Get Down to Brass Tacks",
+        "D": "Best of both worlds"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Refers to a direction when you move from one corner of the square to the opposite",
+      "choices": {
+        "A": "All In The Same Boat",
+        "B": "Good Samaritan",
+        "C": "Sixth Sense",
+        "D": "Kitty-corner"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Someone who helps people sincerely and doesn't ask something back for it",
+      "choices": {
+        "A": "Tie the knot",
+        "B": "Wag the Dog",
+        "C": "Zero Tolerance",
+        "D": "Good Samaritan"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To trick somebody. Also used as a magical phrase by so-called magicians",
+      "choices": {
+        "A": "Saved By The Bell",
+        "B": "When It Rains, It Pours",
+        "C": "Hocus Pocus",
+        "D": "Sixth Sense"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "A good invention",
+      "choices": {
+        "A": "Best thing since sliced bread",
+        "B": "Down To The Wire ",
+        "C": "Best of both worlds",
+        "D": "Against The Clock"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "A very little space",
+      "choices": {
+        "A": "No Room to Swing a Cat",
+        "B": "Without A Doubt",
+        "C": "Put the Pedal to the metal",
+        "D": "Foam at the Mouth"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "The hottest days of the late summer",
+      "choices": {
+        "A": "Flea Market",
+        "B": "Cock and Bull Story",
+        "C": "Dog Days of Summer",
+        "D": "Every Cloud Has A Silver Lining"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "It is much safer to be content with things you have at the moment than take risks and try to reach more in the future",
+      "choices": {
+        "A": "Hit The Sack ",
+        "B": "Last but not least",
+        "C": "The Whole Nine Yards",
+        "D": "A Bird In The Hand Is Worth Two In The Bush"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To be extremely angry",
+      "choices": {
+        "A": "Smell A Rat",
+        "B": "Level playing field ",
+        "C": "Foam at the Mouth",
+        "D": "Hit The Hay"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "To tease somebody",
+      "choices": {
+        "A": "You Are What You Eat",
+        "B": "Josh (about)",
+        "C": "Haste Makes Waste",
+        "D": "Flash In The Pan"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "When someone uses obscene language he/she asks to excuse him/her for it",
+      "choices": {
+        "A": "Keep An Eye On",
+        "B": "Find Your Feet",
+        "C": "Make A Long Story Short",
+        "D": "Excuse my French"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "To become old",
+      "choices": {
+        "A": "Ivy League",
+        "B": "Long in the Tooth",
+        "C": "A Picture Paints a Thousand Words",
+        "D": "A penny for your thoughts"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "You can't form the opinion about someone's character from the first sight or according the appearance only",
+      "choices": {
+        "A": "You Can't Judge A Book By Its Cover",
+        "B": "It's One Thing After Another",
+        "C": "Long in the Tooth ",
+        "D": "Good Samaritan"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To celebrate something, to go out",
+      "choices": {
+        "A": "You Are What You Eat",
+        "B": "Out On The Town",
+        "C": "Cut to the Chase",
+        "D": "Foam at the Mouth"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Successful",
+      "choices": {
+        "A": "Knock On Wood",
+        "B": "In Like Flynn",
+        "C": "Third time's the charm",
+        "D": "Your Guess Is As Good As Mine"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "To trick somebody",
+      "choices": {
+        "A": "Drink like a fish ",
+        "B": "Curiosity Killed The Cat",
+        "C": "Pull Someone's Leg",
+        "D": "Rule Of Thumb"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "When you start a day having a bad mood",
+      "choices": {
+        "A": "Get Up On The Wrong Side Of The Bed",
+        "B": "Field Day",
+        "C": "Let Sleeping Dogs Lie",
+        "D": "Fixed In Your Ways"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "To do something until very late",
+      "choices": {
+        "A": "Jaywalk",
+        "B": "Last but not least",
+        "C": "Til the cows come home",
+        "D": "Icing On The Cake"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "They gave me another two days off. That’s _____________ !",
+      "choices": {
+        "A": "the Ivy League",
+        "B": "icing on the cake",
+        "C": "a cock and bull story",
+        "D": "a toss-up"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Our plan didn’t work. We need to ______________ .",
+      "choices": {
+        "A": "hit the nail on the head",
+        "B": "go to hell in a handbasket",
+        "C": "beat around the bush",
+        "D": "go back to the drawing board"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Darling, don’t hurry, you know that _______________ .",
+      "choices": {
+        "A": "great minds think alike",
+        "B": "a leopard can’t change his spots",
+        "C": "haste makes waste",
+        "D": "actions speak louder than words"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "He missed the bus and it was ________________ . That bus got into an accident.",
+      "choices": {
+        "A": "a blessing in disguise",
+        "B": "a cock and bull story",
+        "C": "a toss-up",
+        "D": "a hot potato"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "It was a __________  between two candidates. I think both were worth to become a mayor.",
+      "choices": {
+        "A": "a hot potato",
+        "B": "a slap on the wrist",
+        "C": "a dime a dozen",
+        "D": "a toss-up"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Helen _________ her sympathetic ______ to Jake.",
+      "choices": {
+        "A": "lent / ear",
+        "B": "lost / head",
+        "C": "piped / down",
+        "D": "smelled / fishy"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Excuse me, sir. I’m quite busy today, may I have  _________ on tomorrow?",
+      "choices": {
+        "A": "a hot potato",
+        "B": "a rain check",
+        "C": "a toss-up",
+        "D": "a cock and bull story"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "It was Sunny who _____________ . I didn’t want to call Mr. White but I had to. When I was dialing his number Sunny came in and said that he had already called him.",
+      "choices": {
+        "A": "smelled a rat",
+        "B": "tied the knot",
+        "C": "saved me by the bell",
+        "D": "stole my thunder"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "John, it seems your rival has got some problems. _____________ , man, so don’t miss your chance!",
+      "choices": {
+        "A": "Tie the knot",
+        "B": "The ball is in your court",
+        "C": "Pull the plug",
+        "D": "Kick the bucket"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Scientists have proved that _______________ . Their recent research shows that lonely people are more prone to evil acts than those who can rely on somebody.",
+      "choices": {
+        "A": "idle hands are the devil’l workshop",
+        "B": "it takes two to tango",
+        "C": "it’s one thing after another",
+        "D": "the bigger they are, the harder they fall"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "I’ve taken an umbrella but it didn’t work. I got soaked through! It’s ____________ .",
+      "choices": {
+        "A": "under the weather",
+        "B": "raining cats and dogs",
+        "C": "water under the bridge",
+        "D": "when pigs fly"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "It’s ___________ for all of us. We’ve been working hard for three years and it’s time to have rest and enjoy the success of the project.",
+      "choices": {
+        "A": "a mumbo-jumbo",
+        "B": "a feeding frenzy",
+        "C": "a field day",
+        "D": "a dead ringer"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "- Do you know the girl who is standing next to Mike? She looks so stupid in this orange dress! - Melanie, you ____________ . She’s a perfect manager by the way.",
+      "choices": {
+        "A": "don’t put all your eggs in one basket",
+        "B": "don’t count your chickens before they hatch",
+        "C": "can’t cut the mustard",
+        "D": "can’t judge a book by its cover"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "I have to play the __________ during the discussion in order to activate the conversation and get the maximum effect out of it.",
+      "choices": {
+        "A": "devil’s advocate",
+        "B": "a charley horse",
+        "C": "as high as a kite",
+        "D": "full monty"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "We need to break the deadlock - let’s ____________ and try to trace the development of the situation from the very beginning.",
+      "choices": {
+        "A": "go down like a lead balloon",
+        "B": "go out on a limb",
+        "C": "put a sock in it",
+        "D": "get down to brass tacks"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Why do you always try to ____________ when it’s your fault?",
+      "choices": {
+        "A": "pick up your ears",
+        "B": "pass the buck",
+        "C": "queer somebody’s pitch",
+        "D": "use your loaf"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Jake’s _____________ . He’s down with viral fever so he won’t come to the party.",
+      "choices": {
+        "A": "a dead ringer",
+        "B": "wild and woolly",
+        "C": "over the top",
+        "D": "under the weather"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "- Dear, why do you always complain about your fit? It’s simple: _____________ . Try to change your food list.",
+      "choices": {
+        "A": "you can’t take it with you",
+        "B": "practice makes perfect",
+        "C": "you are what you eat",
+        "D": "let sleeping dogs lie"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "He left me with no money in an unknown town two years ago. I didn’t know how I could even get home after that. Now it’s difficult to ____________ after what he had done.",
+      "choices": {
+        "A": "let bygones be bygones",
+        "B": "let the cat out of the bag",
+        "C": "smell a rat",
+        "D": "wag the dog"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "I’ve been trying to find an error in my code for several hours. But I’m ________ . Can do nothing with it.",
+      "choices": {
+        "A": "without a doubt",
+        "B": "up a blind alley",
+        "C": "not playing with a full deck",
+        "D": "making no bones about"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Sarah, I beg you, do not tell dad about the last party. _____________ ! Or he won’t let us go to the party next time.",
+      "choices": {
+        "A": "Let sleeping dogs lie",
+        "B": "Start from scratch",
+        "C": "Turn a blind eye",
+        "D": "Make a long story short"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "It’s like _________ with Jeremy’s efforts to reduce wages. The main problem is that the company’s overstaffed.",
+      "choices": {
+        "A": "wag the dog",
+        "B": "zero tolerance",
+        "C": "mum’s the word",
+        "D": "no room to swing a cat"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Dustin ___________ her feelings. He can easily go out with girls and come home in the morning.",
+      "choices": {
+        "A": "is glad to see the back of",
+        "B": "makes no bones about",
+        "C": "has an axe to grind",
+        "D": "goes for broke"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "He scored __________ during his first game after the injury.",
+      "choices": {
+        "A": "a scapegoat",
+        "B": "a skid row",
+        "C": "the last straw",
+        "D": "a hat trick"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Don’t make me ____________ ! I came home and saw that the TV set had already been broken!",
+      "choices": {
+        "A": "a loose cannon",
+        "B": "scot-free",
+        "C": "the scapegoat",
+        "D": "sick as a dog"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "As for me, water polo combines _____________ . I love swimming and being a part of a team either.",
+      "choices": {
+        "A": "third time’s a charm",
+        "B": "the best of both worlds",
+        "C": "a piece of cake",
+        "D": "an arm and a leg"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Justin has ________________  because his little brother didn't let him sleep all night.",
+      "choices": {
+        "A": "a penny for his thoughts",
+        "B": "an apple of his eye",
+        "C": "no dice",
+        "D": "a chip on his shoulder"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Wait a minute, Steve. Maybe there’s _______________ . We should let him do what he suggests.",
+      "choices": {
+        "A": "a method in Carl’s madness",
+        "B": "Carl’s rule of thumb",
+        "C": "Carl in the buff",
+        "D": "Carl’s cup of Joe"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "We all should stand strictly against racism and ___________ all over the world.",
+      "choices": {
+        "A": "cup of Joe",
+        "B": "southpaws",
+        "C": "ethnic cleansing",
+        "D": "nest eggs"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Jeremy works hard to make up a huge _____________ . He needs money to buy a house in the future.",
+      "choices": {
+        "A": "graveyard shift",
+        "B": "kitty-corner",
+        "C": "skid row",
+        "D": "nest egg"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Brittany joined the company a month ago but she has already _________ in a new team.",
+      "choices": {
+        "A": "found her feet",
+        "B": "excused her French",
+        "C": "gave her the slip",
+        "D": "gone the extra mile"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Alice, you’d better not visit boss today. Seems he ________________ .",
+      "choices": {
+        "A": "hit the nail on the head",
+        "B": "went for broke",
+        "C": "has got up on the wrong side of the bed",
+        "D": "knocked the wood "
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "____________ , John! Don’t let him escape again.",
+      "choices": {
+        "A": "Keep an eye on him",
+        "B": "Keep body and soul together",
+        "C": "The whole nine yards",
+        "D": "Turn a blind eye"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "- Hey, Bill! ___________ ! You can not spend another day in bed doing nothing!",
+      "choices": {
+        "A": "Keep body and soul together",
+        "B": "Wear your heart on your sleeve",
+        "C": "Your guess is as good as mine",
+        "D": "Rise and shine"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Mr. Judsell is so afraid of spending all his money. But what is it all for? He ____________ at last.",
+      "choices": {
+        "A": "burns the midnight oil",
+        "B": "can’t take it with him",
+        "C": "is all bark and no bite",
+        "D": "cries over spilt milk"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "The player’s got a __________ . He can’t finish the game.",
+      "choices": {
+        "A": "cup of Joe",
+        "B": "dead ringer",
+        "C": "charley horse",
+        "D": "sixth sense"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Charlie is about to get off _______ from a crime he committed last month.",
+      "choices": {
+        "A": "scot-free",
+        "B": "doozy",
+        "C": "in the buff",
+        "D": "over the top"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Hey, Rick! _____________ ! We are in a hurry and you know it!",
+      "choices": {
+        "A": "Pass the buck",
+        "B": "Put the pedal to the metal",
+        "C": "Turn a blind eye",
+        "D": "Rome was not built in one day"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Don't envy him, Peter. It was very difficult to reach the power he has. And remember - __________ .",
+      "choices": {
+        "A": "at the drop of a hat",
+        "B": "a picture paints a thousand words",
+        "C": "the bigger they are, the harder they fall",
+        "D": "add fuel to the fire"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Ethan relied on Ella’s opinion at first but then he realized that she is ______________ .",
+      "choices": {
+        "A": "a blessing in disguise",
+        "B": "against the clock",
+        "C": "a hot potato",
+        "D": "barking up the wrong tree"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Good singers are  ____________ here. It's harder to find a skillful drummer.",
+      "choices": {
+        "A": "a dime dozen",
+        "B": "a hot potato",
+        "C": "a piece of cake",
+        "D": "an apple of my eye"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "David was ________________ Steve because he hated him so much.",
+      "choices": {
+        "A": "glad to see the back of",
+        "B": "icing on the cake",
+        "C": "not playing with a full deck",
+        "D": "like a chicken with its head cut off"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "I don’t trust April anymore. She ______________ .",
+      "choices": {
+        "A": "lived high on the hog",
+        "B": "let bygones be bygones",
+        "C": "knew the ropes",
+        "D": "has let the cat out of the bag"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "My grandmother always __________ across busy streets. She really thinks everyone should stop before her whenever she goes.",
+      "choices": {
+        "A": "joshes",
+        "B": "jaywalks",
+        "C": "liquors someone up",
+        "D": "adds insult to injury"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Logan is like  ______________ . Unless he sees something with his own eyes he won’t believe you.",
+      "choices": {
+        "A": "a hot potato",
+        "B": "a piece of cake",
+        "C": "a doubting Thomas",
+        "D": "an apple of my eye"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Bill, stop _______________ ! I want to know where you spent last night right now!",
+      "choices": {
+        "A": "biting off more than you can chew",
+        "B": "burning the midnight oil",
+        "C": "barking up the wrong tree",
+        "D": "beating around the bush"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "John admitted that there were a lot of cases when the team could do more. But that’s _____________ . We should move further.",
+      "choices": {
+        "A": "water under the bridge",
+        "B": "van Gogh’s ear for music",
+        "C": "under the weather",
+        "D": "a pig in a poke"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Bob _______________ by telling the boss about the advantages of a new project.",
+      "choices": {
+        "A": "pulled Nelly’s leg",
+        "B": "gave Nelly the slip",
+        "C": "queered Nelly’s pitch",
+        "D": "joshed Nelly"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Sandra _________ Carl about his ridiculous trousers.",
+      "choices": {
+        "A": "jaywalked",
+        "B": "joshed",
+        "C": "slapped on the wrist",
+        "D": "was glad to see the back of"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "What earned William last month was _____________ . I don’t understand how he’s going to get out of debts.",
+      "choices": {
+        "A": "a drop in the bucket",
+        "B": "a hot potato",
+        "C": "a penny saved is a penny earned",
+        "D": "a penny for your thoughts"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Samuel is _______________ . He is going to take the exams next week.",
+      "choices": {
+        "A": "drinking like a fish",
+        "B": "going down like a lead balloon",
+        "C": "burning the midnight oil",
+        "D": "going out on a limb"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Patrick is ______________ today. He couldn’t manage the project.",
+      "choices": {
+        "A": "getting his walking papers",
+        "B": "going down like a lead balloon",
+        "C": "burning the midnight oil",
+        "D": "going out on a limb"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Beatrice has ______________ with her younger sister. She always takes her lipstick and never returns it back.",
+      "choices": {
+        "A": "a hot potato",
+        "B": "a loose cannon",
+        "C": "an axe to grind",
+        "D": "mumbo jumbo"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "It’s hard to be _________________ . Especially when no one makes the first step towards you.",
+      "choices": {
+        "A": "a loose cannon",
+        "B": "a new kid on the block",
+        "C": "a pig in a poke",
+        "D": "on pins and needles"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "This is ___________ strictly. Our leader was accused of sexual harassment 6 years ago.",
+      "choices": {
+        "A": "on the fence",
+        "B": "out of the blue",
+        "C": "off the hook",
+        "D": "off the record"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "So guys, _______________ , this theme is very complicated. You’d better listen to me attentively.",
+      "choices": {
+        "A": "pick up your ears",
+        "B": "smell a rat",
+        "C": "tie the knot",
+        "D": "turn a blue eye"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "- Persie, how long will it take to complete the project? Our clients start to lose patience. - Caroline, ______________ ! I should do everything properly.",
+      "choices": {
+        "A": "over my dead body",
+        "B": "mum’s the word",
+        "C": "let sleeping dogs lie",
+        "D": "Rome wasn’t built in one day"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Mom has cooked a _____________ chicken.",
+      "choices": {
+        "A": "kitty-corner",
+        "B": "feeding frenzy",
+        "C": "dead ringer",
+        "D": "finger lickin’ good"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "____________ , I’ll pass the exam tomorrow.",
+      "choices": {
+        "A": "Come hell or high water",
+        "B": "Curiosity killed the cat",
+        "C": "Down to the wire",
+        "D": "Every cloud has a silver lining"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "These are the __________ . Enjoy them because the rainy autumn is at the doorstep.",
+      "choices": {
+        "A": "under the weather",
+        "B": "fool’s gold",
+        "C": "cups of Joe",
+        "D": "dog days of summer"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Brooke said: ‘’_____________ for me! It’s my turn to take the exam.’’",
+      "choices": {
+        "A": "Cry over spilt milk",
+        "B": "Curiosity killed the cat",
+        "C": "Keep your fingers crossed",
+        "D": "Drastic times call for drastic measures"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "- Tomorrow I’ll get the role. I need to tell everyone this news! - Fonda, ______________ . Wait till tomorrow with this news.",
+      "choices": {
+        "A": "don’t count your chickens before they hatch",
+        "B": "you can’t take it with you",
+        "C": "you can’t judge a book by its cover",
+        "D": "you are what you eat"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "The Prime Minister pointed out that the government is committed to __________ towards corruption",
+      "choices": {
+        "A": "wine and dine",
+        "B": "wild and woolly",
+        "C": "zero tolerance",
+        "D": "tongue-in-cheek"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "A good __________ if you only begin learning a foreign language is to learn at least 20 new words a day.",
+      "choices": {
+        "A": "kitty-corner",
+        "B": "rule of thumb",
+        "C": "hat trick",
+        "D": "hocus pocus"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Roy is ___________ . It’s easier to hire someone new who is more flexible to the new demands of the market.",
+      "choices": {
+        "A": "gone for broke",
+        "B": "doozy",
+        "C": "drunk like a fish",
+        "D": "fixed in his ways"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "- Pfff, I didn’t want to receive tickets to the theatre. - Forrest, ____________ ! You got them for free.",
+      "choices": {
+        "A": "don’t put your all your eggs in one basket",
+        "B": "don’t count your chickens before they hatch",
+        "C": "don’t look at a gift horse in the mouth",
+        "D": "you can’t take it with you"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Oh no, I can’t listen to him anymore. John has _____________ . Somebody, please, make him stop singing!",
+      "choices": {
+        "A": "Van Gogh’s ear to music",
+        "B": "a hot potato",
+        "C": "a piece of cake",
+        "D": "a pig in a poke"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "A lot of people are afraid to _____________ . Many of us got hurt after that.",
+      "choices": {
+        "A": "turn a blind eye",
+        "B": "make a long story short",
+        "C": "let sleeping dogs lie",
+        "D": "wear their hearts on their sleeves"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Sarah has ____________ . I think she can’t take part in the project anymore.",
+      "choices": {
+        "A": "run out of steam",
+        "B": "turned a blind eye",
+        "C": "a spitting image",
+        "D": "a rule of thumb"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Oh no. That was for sure _____________ ! I can’t take his pranks anymore. I’m going to tell his mother about his behaviour.",
+      "choices": {
+        "A": "a hot potato",
+        "B": "third time’s the charm",
+        "C": "a son of a gun",
+        "D": "the last straw"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "I’m  ____________ ! It’s just unbearable to wait for the test result for so long.",
+      "choices": {
+        "A": "off the hook",
+        "B": "on pins and needles",
+        "C": "off the record",
+        "D": "over the top"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Our company provides a __________ for every newcomer.",
+      "choices": {
+        "A": "no dice",
+        "B": "no room to swing a cat",
+        "C": "a charley horse",
+        "D": "level playing field"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Camilla, stop ____________ . You crashed your car, but the life is going on! You’ll buy another one sooner or later.",
+      "choices": {
+        "A": "crying wolf",
+        "B": "burning the midnight oil",
+        "C": "crying over spilt milk",
+        "D": "letting the cat out of the bag"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Tracey is ___________ about travelling to Australia. She can’t decide if she wants to go there or not.",
+      "choices": {
+        "A": "on the fence",
+        "B": "off the hook",
+        "C": "over the top",
+        "D": "off the record"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "This laptop is a ___________ . You paid more than $400 but you hadn’t even seen it.",
+      "choices": {
+        "A": "sick as a dog",
+        "B": "over the top",
+        "C": "going for broke",
+        "D": "pig in a poke"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "I don’t think I will be able to go out with you tonight. I’m ____________ .",
+      "choices": {
+        "A": "sick as a dog",
+        "B": "over the top",
+        "C": "going for broke",
+        "D": "giving you the slip"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "The advertising campaign appeared to be __________ . We’ve spent thousands of dollars but earned less than a half of this sum.",
+      "choices": {
+        "A": "over the top",
+        "B": "fool’s gold",
+        "C": "out of the blue",
+        "D": "a flash in the pan"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Patrick decided to gather everybody to make sure that we all are ___________ .",
+      "choices": {
+        "A": "out of the blue",
+        "B": "on the same page",
+        "C": "on the fence",
+        "D": "at the drop of a hat"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Madison thinks she’s a celebrity. She buys expensive clothes and bags but lives in a tiny flat and can not make ends meet very often. Indeed, ________________ .",
+      "choices": {
+        "A": "a house devided against itself can not stand",
+        "B": "a penny for your thoughts",
+        "C": "a fool and his money are easily parted",
+        "D": "a blessing in disguise"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "I’ve lost my job and I don’t know how to make ends meet the following month. I hope, that ____________ and I’ll get a new job soon.",
+      "choices": {
+        "A": "it takes two to tango",
+        "B": "your guess is as good as mine",
+        "C": "when it rains it pours",
+        "D": "every cloud has a silver lining"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "I think it’s important to try different activities, food, hobbies and travel all over the world. ________________ .",
+      "choices": {
+        "A": "Let bygones be bygones.",
+        "B": "It’s a small world.",
+        "C": "Variety is the spice of life.",
+        "D": "Curiosity killed the cat."
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Bill, if you ____________ for nothing no one will come to help you when you are really in need.",
+      "choices": {
+        "A": "cry wolf",
+        "B": "cut to the chase",
+        "C": "can’t cut the mustard",
+        "D": "bite off more than you can chew"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "I don’t like to _____________ . I always have a variety of ways to earn money.",
+      "choices": {
+        "A": "put all eggs in one basket",
+        "B": "run out of steam",
+        "C": "to play with a full deck",
+        "D": "wear my heart on my sleeve"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Her hat is really _________ . Natural feathers, lots of decorations.. I think it’s too much.",
+      "choices": {
+        "A": "a dry run",
+        "B": "doozy",
+        "C": "a loose cannon",
+        "D": "up a blind alley"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "I lost my keys two days ago. Yesterday it was my cat that tore my skirt. And finally, today I’ve broken my phone. Indeed, ____________ .",
+      "choices": {
+        "A": "when it rains, it pours.",
+        "B": "curiosity killed the cat.",
+        "C": "a penny for your thoughts",
+        "D": "a blessing in disguise"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "- Will ‘The Patriots’ defeat ‘The Reds’? What do you think? - Pfff, only __________ ! I do really think they are too weak to win.",
+      "choices": {
+        "A": "wine and dine",
+        "B": "without a doubt",
+        "C": "wag the dog",
+        "D": "when pigs fly"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "My sister got herself fully prepared for the celebration: she got her hairstyle and manicure done, she bought a new dress and new shoes. She went ____________ .",
+      "choices": {
+        "A": "scot-free",
+        "B": "the whole nine yards",
+        "C": "over my dead body",
+        "D": "on pins and needles"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "That news came ______________ . I wasn’t ready to hear that our uncle was gone.",
+      "choices": {
+        "A": "out on a town",
+        "B": "off the hook",
+        "C": "in like flynn",
+        "D": "out of the blue"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "The family has to _____________ after they lost the only breadwinner a year ago.",
+      "choices": {
+        "A": "keep body and soul together",
+        "B": "live high on the hog",
+        "C": "pipe down",
+        "D": "tie the knot"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "It’s my ___________ that tells me not to go there.",
+      "choices": {
+        "A": "tongue-in-cheek",
+        "B": "mumbo jumbo",
+        "C": "sixth sense",
+        "D": "eighty-six"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "They played aggressively and enthusiastically _____________ . And finally they snatched the victory.",
+      "choices": {
+        "A": "at the drop of a hat",
+        "B": "down to the wire",
+        "C": "best of both worlds",
+        "D": "feeding frenzy"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "My friend likes to attend ___________ . She always finds something rare and unique there.",
+      "choices": {
+        "A": "flea markets",
+        "B": "green rooms",
+        "C": "the Ivy League",
+        "D": "rain checks"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "- I heard shooting in the ________ area last night. - It’s not a surprise. There are so many criminals and homeless.",
+      "choices": {
+        "A": "green room",
+        "B": "toss-up",
+        "C": "Ivy League",
+        "D": "skid row"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "James tried hard to reconcile his colleagues working on the project because he knew that a __________ .",
+      "choices": {
+        "A": "leopard can’t change his spots",
+        "B": "bird in the hand is worth two in the bush",
+        "C": "house divided against itself cannot stand",
+        "D": "picture paints a thousand words"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "I love swimming and also it is important to me to be a part of the team. So, I get the ______________.",
+      "choices": {
+        "A": "house divided against itself cannot stand",
+        "B": "sixth sense",
+        "C": "Ivy League",
+        "D": "best of two worlds"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Emma, stop reprehending your father. _________________ . He will certainly do that again.",
+      "choices": {
+        "A": "Wear your heart on your sleeve",
+        "B": "A leopard can’t change his spots",
+        "C": "Drastic times call for drastic measures",
+        "D": "A house devided against itself can not stand"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Unfortunately, we need to fire almost a half of our employees in order to decrease financial expenses. ___________________ .",
+      "choices": {
+        "A": "Elvis has left the building",
+        "B": "Come hell or high water",
+        "C": "Haste makes waste",
+        "D": "Drastic times call for drastic measures"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Dustin didn’t know that July was his own ______________ . She was born after he had left Mexico.",
+      "choices": {
+        "A": "flesh and blood",
+        "B": "hot potato",
+        "C": "piece of cake",
+        "D": "charley horse"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Daisy, what about a ___________ ? There’s a wonderful cafe down the street.",
+      "choices": {
+        "A": "flesh and blood",
+        "B": "charley horse",
+        "C": "cup of Joe",
+        "D": "nest egg"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Michael was running around the room like ____________ . He couldn’t find his documents.",
+      "choices": {
+        "A": "a chicken with its head off",
+        "B": "a nest egg",
+        "C": "a pig in a poke",
+        "D": "a scapegoat"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "- I’ve tried to pass the driving test twice, but I couldn’t succeed. - You should definitely try again. ________________ .",
+      "choices": {
+        "A": "Let bygones be bygones",
+        "B": "Keep body and soul together",
+        "C": "Elvis has left the building",
+        "D": "The third time’s the charm"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "During the interrogatory the investigators ____________ . Something suspicious was there in Mr. Smith’s evidence.",
+      "choices": {
+        "A": "lived high on the hog",
+        "B": "smelled a rat",
+        "C": "liquored someone up",
+        "D": "lost head"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Grace, you’re ____________ ! The coach has included you in the main team!",
+      "choices": {
+        "A": "in the bag",
+        "B": "in the buff",
+        "C": "in the heat of the moment",
+        "D": "in like Flynn"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Stacey, ____________ ! Today you’ve lost but tomorrow everything can change!",
+      "choices": {
+        "A": "keep your chin up",
+        "B": "kick the bucket",
+        "C": "pass the buck",
+        "D": "cut to the chase"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Mark forgets that ______________ . He always wants to know everything about everybody.",
+      "choices": {
+        "A": "Elvis has left the building",
+        "B": "the bigger they are, the harder they fall",
+        "C": "curiosity killed the cat",
+        "D": "idle hands are the devil’l workshop"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "This car has ____________ : trip computer, speed control, mp3 decoder, electronic stability control..",
+      "choices": {
+        "A": "a charley horse",
+        "B": "a level playing field",
+        "C": "everything but the kitchen sink",
+        "D": "run out of steam"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "They ___________ in a little town in France a year ago.",
+      "choices": {
+        "A": "tied the knot",
+        "B": "saved by the bell",
+        "C": "crossed their fingers",
+        "D": "fixed in their ways"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "The magazine published an image with Fred _________ towards the reporter.",
+      "choices": {
+        "A": "hitting the hay",
+        "B": "hitting the sack",
+        "C": "going the extra mile",
+        "D": "flipping the bird"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "The criminal ______________ from the town’s jail.",
+      "choices": {
+        "A": "pulled guards’ leg",
+        "B": "crossed guards’ fingers",
+        "C": "gave guards the slip",
+        "D": "queered guards’ pitch"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "I thought I could rely on Bill. But when I asked him for help he __________________ .",
+      "choices": {
+        "A": "piped down",
+        "B": "left me out on a limb",
+        "C": "picked up my ears",
+        "D": "started from scratch"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "His words _______________ . I don’t believe him.",
+      "choices": {
+        "A": "smell a rat",
+        "B": "made a long story short",
+        "C": "stole my thunder",
+        "D": "smell fishy"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Massive migration is a real ____________ for European countries.",
+      "choices": {
+        "A": "hot potato",
+        "B": "piece of cake",
+        "C": "slap on the wrist",
+        "D": "rule of thumb"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "That ___________ knows how to get all the stuff.",
+      "choices": {
+        "A": "southpaw",
+        "B": "rule of thumb",
+        "C": "charley horse",
+        "D": "son of a gun"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "We felt great and were having much fun in this club. So we decided to stay there ___________ .",
+      "choices": {
+        "A": "on the same page",
+        "B": "til cows come home",
+        "C": "scot-free",
+        "D": "feeding frenzy"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Things are becoming _____________ in that club! Let’s go party there.",
+      "choices": {
+        "A": "wild and woolly",
+        "B": "scot-free",
+        "C": "in the bag",
+        "D": "fuddy-duddy"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "I think the election is __________ . Our party has got the support of the majority of voters.",
+      "choices": {
+        "A": "in the bag",
+        "B": "in the buff",
+        "C": "a knee-jerk reaction",
+        "D": "hocus pocus"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Our friend ________ unexpectedly. It’s a great loss.",
+      "choices": {
+        "A": "killed two birds with one stone",
+        "B": "kicked the bucket",
+        "C": "turned a blind eye",
+        "D": "used his loaf"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "On the first date Jacob took Sandra to ________ . He spent a half of his monthly salary but they have never met again since that night.",
+      "choices": {
+        "A": "wild and woolly",
+        "B": "wag the dog",
+        "C": "put the pedal to the metal",
+        "D": "wine and dine"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "I think it would be great to ________ to celebrate my birthday.",
+      "choices": {
+        "A": "make a long story short",
+        "B": "go out on a limb",
+        "C": "go out on the town",
+        "D": "put all eggs in one basket"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "My sister loves to __________ chocolate.",
+      "choices": {
+        "A": "keep an eye on",
+        "B": "pig out on",
+        "C": "to be glad to see the back of",
+        "D": "cry over spilt milk"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Anthony, I ask you to ________ . We do not have much time to listen to all the details.",
+      "choices": {
+        "A": "cut to the chase",
+        "B": "come hell or high water",
+        "C": "cry wolf",
+        "D": "wine and dine"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Grover _________ . He comes home drunk almost every night.",
+      "choices": {
+        "A": "goes out on a limb",
+        "B": "drinks like a fish",
+        "C": "hits the nail on the head",
+        "D": "smells fishy"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "I hate him so much! He’s being so **** (*obscene language used) stupid all the time, ____________ !",
+      "choices": {
+        "A": "come hell or high water",
+        "B": "over my dead body",
+        "C": "practice makes perfect",
+        "D": "excuse my French"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "My sister is _________ . I can’t even understand how she can write with the left hand.",
+      "choices": {
+        "A": "a spitting image",
+        "B": "a cup of Joe",
+        "C": "a southpaw",
+        "D": "kitty-corner"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Stephanie was learning the poem while washing the dish. She was _______________ .",
+      "choices": {
+        "A": "killing two birds with one stone",
+        "B": "knocking on wood",
+        "C": "keeping body and soul together",
+        "D": "making a long story short"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "I don’t think that her past is a real support for her election campaign. She appeared ________ on a variety of magazine covers some years ago.",
+      "choices": {
+        "A": "in the bag",
+        "B": "feeding frenzy",
+        "C": "long in the tooth",
+        "D": "in the buff"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "I think that Jerry is going to make a proposal to Helen. But ______ about it.",
+      "choices": {
+        "A": "mumbo jumbo",
+        "B": "mom’s the word",
+        "C": "lose head",
+        "D": "no dice"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Travor tried to ________ to get more information about his clients.",
+      "choices": {
+        "A": "give Bill the slip",
+        "B": "pull Bill’s leg",
+        "C": "pick up Bill’s ears",
+        "D": "liquor Bill up"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "- Mom, I want to buy a skateboard.. - ____________ ! It’s a dangerous hobby, don’t you know it?",
+      "choices": {
+        "A": "Elvis has left the building",
+        "B": "Excuse my French",
+        "C": "Over my dead body",
+        "D": "Come hell or high water"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Chasey, _________ ! I can’t hear your screams anymore!",
+      "choices": {
+        "A": "pipe down",
+        "B": "smell a rat",
+        "C": "pass the buck",
+        "D": "put the pedal to the metal"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Well, ______________ , they decided to live their own lives apart from each other.",
+      "choices": {
+        "A": "to steal someone’s thunder",
+        "B": "to make a long story short",
+        "C": "the bigger they are, the harder they fall",
+        "D": "Rome was not built in one day"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Taylor’s little son is a _____________ of his father.",
+      "choices": {
+        "A": "spitting image",
+        "B": "devil’s advocate",
+        "C": "charley horse",
+        "D": "southpaw"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "- Is it really an aster? - ________ . Trust me, I know what I’m talking about.",
+      "choices": {
+        "A": "Mumbo jumbo",
+        "B": "Zero tolerance",
+        "C": "You can’t judge a book by its cover",
+        "D": "Without a doubt"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Sophia, why are you keeping silence? ____________________ !",
+      "choices": {
+        "A": "A penny saved is a penny earned",
+        "B": "A fool and his money are easily parted",
+        "C": "A penny for your thoughts",
+        "D": "Beat around the bush"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "This tablet is ___________________ .",
+      "choices": {
+        "A": "against the clock",
+        "B": "the best thing since sliced bread",
+        "C": "all bark and no bite",
+        "D": "a chip on your shoulder"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "No, I’d better go by bus than take a taxi. It’s just cheaper.  _________________ .",
+      "choices": {
+        "A": "A penny for your thoughts",
+        "B": "A drop in a bucket",
+        "C": "A penny saved is a penny earned",
+        "D": "A doubting Thomas"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Andrew promised Sandra that he would finish the project by the following week but I think he _______________ . He’s busy, I don’t believe he would find time for it.",
+      "choices": {
+        "A": "adds fuel to the fire",
+        "B": "bites off more than he can chew",
+        "C": "goes down like a lead balloon",
+        "D": "gets up on the wrong side of the bed"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "It still causes Barbara to ______________ whenever Helen’s name is mentioned.",
+      "choices": {
+        "A": "go the extra mile",
+        "B": "hit the sack",
+        "C": "jaywalk",
+        "D": "foam at the mouth"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "- I’ve never expected that she can be so rude! - Don’t pay attention to her words. She said that __________________ .",
+      "choices": {
+        "A": "in the heat of the moment",
+        "B": "in the buff",
+        "C": "in like flynn",
+        "D": "on the fence"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "I think the movie is ___________ . There is too much aggression and profanity.",
+      "choices": {
+        "A": "off the wrong foot",
+        "B": "off the record",
+        "C": "on the fence",
+        "D": "over the top"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "- Oh, God, I think I’ll never learn to drive. - Mia, what are you talking about? Never give up - __________________ !",
+      "choices": {
+        "A": "a penny saved is a penny earned",
+        "B": "practice makes perfect",
+        "C": "pull the plug",
+        "D": "put a sock in it"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "During the financial crisis Bob lost everything. Now he has to _______________ .",
+      "choices": {
+        "A": "start from the scratch",
+        "B": "tie the knot",
+        "C": "live high on the hog",
+        "D": "know the ropes"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Well, _____________ . We all now have to think about how we can save the project.",
+      "choices": {
+        "A": "it’s a small world",
+        "B": "it takes two to tango",
+        "C": "curiosity killed the cat",
+        "D": "you are what you eat"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "- They ask me to describe my personality in a written form. Oooph, it’s tiresome. - Send them your best photos. _______________ .",
+      "choices": {
+        "A": "A picture paints a thousand words",
+        "B": "A penny for your thoughts",
+        "C": "A leopard can’t change his spots",
+        "D": "A bird in the hand is worth two in the bush"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "The elections are not going to be ____________ . Our leader has got a contradictory reputation.",
+      "choices": {
+        "A": "against the clock",
+        "B": "a piece of cake",
+        "C": "a drop in a bucket",
+        "D": "an arm and a leg"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "I thought that dad would be very angry with me when I came home late yesterday. But unexpectedly I got ____________________ .",
+      "choices": {
+        "A": "flesh and blood",
+        "B": "a slap on the wrist",
+        "C": "a piece of cake",
+        "D": "mumbo jumbo"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "The government promised to solve the problem with unemployment as soon as possible. I hope, they remember that ___________________ .",
+      "choices": {
+        "A": "you can’t take it with you",
+        "B": "a penny saved is a penny earned",
+        "C": "a picture paints a thousand words",
+        "D": "actions speak louder than words"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "This is _________________ . Don’t believe him.",
+      "choices": {
+        "A": "a piece of cake",
+        "B": "a chip on your shoulder",
+        "C": "a cock and bull story",
+        "D": "a hot potato"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "At first they were so happy to find some mineral resembling gold. But unfortunately it appeared to be a ______________ .",
+      "choices": {
+        "A": "fool’s gold",
+        "B": "a hot potato",
+        "C": "a new kid on the block",
+        "D": "a cup of Joe"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Chris has passed a difficult way _____________ . He can be proud of himself.",
+      "choices": {
+        "A": "in the heat of the moment",
+        "B": "not playing with a full deck",
+        "C": "over the top",
+        "D": "from rags to riches"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "It was so unexpected that she had _________ on the project.",
+      "choices": {
+        "A": "made a long story short",
+        "B": "pulled the plug",
+        "C": "worn her heart on her sleeve",
+        "D": "added fuel to the fire"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "- Do you know that Jason has married Kristy? - Stop _____________ ! They hate each other!",
+      "choices": {
+        "A": "pulling my leg",
+        "B": "piping down",
+        "C": "putting the pedal to the metal",
+        "D": "crying over spilt milk"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Brittany ____________ at the ceremony. To everyone’s surprise she really looked absolutely stunning.",
+      "choices": {
+        "A": "pulled Jennifer’s leg",
+        "B": "picked up Jennifer’s ears",
+        "C": "liquored Jennifer up",
+        "D": "stole Jennifer’s thunder"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "______________ ! We are trying to sleep here!",
+      "choices": {
+        "A": "Put a sock in it",
+        "B": "Haste makes waste",
+        "C": "Let bygones be bygones",
+        "D": "The third time’s the charm"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Carol was upset with John’s behavior. She received a ________ message from him.",
+      "choices": {
+        "A": "feeding frenzy",
+        "B": "tongue in cheek",
+        "C": "flesh and blood",
+        "D": "spitting image"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Karl preferred to ________ to what was happening.",
+      "choices": {
+        "A": "to make a long story short",
+        "B": "turn a blind eye",
+        "C": "start from scratch",
+        "D": "smell a rat"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Our boss is getting _________ . He can’t realize that the company needs a new aggressive advertising campaign to stay on top.",
+      "choices": {
+        "A": "long in the tooth",
+        "B": "a loose cannon",
+        "C": "against the clock",
+        "D": "a cup of Joe"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "We asked the manager if there was a chance to save the project, but he said ________ .",
+      "choices": {
+        "A": "it’s a small world",
+        "B": "in the buff",
+        "C": "a slap on the wrist",
+        "D": "no dice"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "Barry is ___________ . We can not rely on him because you never know what he will do in next minute.",
+      "choices": {
+        "A": "in the buff",
+        "B": "a charley horse",
+        "C": "a loose cannon",
+        "D": "a spitting image"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Oh no, I won’t live in this house. There isn’t __________ .",
+      "choices": {
+        "A": "a room to swing a cat",
+        "B": "a penny for your thoughts",
+        "C": "a southpaw",
+        "D": "a chip on your shoulder"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "It's really _________ ! I met Kara, my school friend, on Times Square! We haven’t seen each other for 7 years.",
+      "choices": {
+        "A": "a dry run",
+        "B": "a small world",
+        "C": "under the weather",
+        "D": "fool’s gold"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Mr. Tompson is a real ____________ . It’s not only about his style, but more about his way of thinking and manners.",
+      "choices": {
+        "A": "hot potato",
+        "B": "pig in a poke",
+        "C": "dead ringer",
+        "D": "fuddy-duddy"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "His inappropriate joke ____________ .",
+      "choices": {
+        "A": "went out on a limb",
+        "B": "piped down",
+        "C": "went down like a lead balloon",
+        "D": "passed the buck"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Gloria, don’t __________ ! You know that I hate when you don’t tell me where you spent last night.",
+      "choices": {
+        "A": "drive me up the wall",
+        "B": "start from the scratch",
+        "C": "put the pedal to the metal",
+        "D": "smell a rat"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "I lost my purse yesterday and, __________ , I couldn’t find the keys today in the morning.",
+      "choices": {
+        "A": "feeding frenzy",
+        "B": "to add insult to injury",
+        "C": "killing two birds with one stone",
+        "D": "went the extra mile"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Tyler, don’t you see that your words are _____________ ? She’s angry with you, you’d better keep silent and go away.",
+      "choices": {
+        "A": "going out on a limb",
+        "B": "adding fuel to the fire",
+        "C": "passing the buck",
+        "D": "cutting to the chase"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Oh, my God. Animals __________ in this area. Somebody has poisoned the water in the river.",
+      "choices": {
+        "A": "make no bones about",
+        "B": "go down like a lead balloon",
+        "C": "pipe down",
+        "D": "drop like flies"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "It's the _______ here! We can buy food and also some computer stuff in one shop.",
+      "choices": {
+        "A": "loose cannon",
+        "B": "mumbo jumbo",
+        "C": "axe to grind",
+        "D": "full monty"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "____________. You never know whom they will choose for the position of a senior manager.",
+      "choices": {
+        "A": "It’s anyone’s call",
+        "B": "A penny saved is a penny earned",
+        "C": "The bigger they are, the harder they fall",
+        "D": "A bird in the hand is worth two in the bush"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Mike decided to ___________ . He changed job and moved to another city.",
+      "choices": {
+        "A": "smell a rat",
+        "B": "go for broke",
+        "C": "turn a blind eye",
+        "D": "put a sock in it"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "We need another _______ before the performance. I think that most of the actors are unprepared.",
+      "choices": {
+        "A": "scot-free",
+        "B": "graveyard shift",
+        "C": "kitty-corner",
+        "D": "dry run"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "We need to work ___________ to send the concept before Tuesday.",
+      "choices": {
+        "A": "off the record",
+        "B": "against the clock",
+        "C": "up a blind alley",
+        "D": "not playing with a full deck"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Alyssa is ___________ . She always says that she’s going to start jogging, but she never does it.",
+      "choices": {
+        "A": "a dead ringer",
+        "B": "wild and woolly",
+        "C": "over the top",
+        "D": "all bark and no bite"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "We don’t think we will _________ if we suggest changing the coach.",
+      "choices": {
+        "A": "go out on the town",
+        "B": "make a long story short",
+        "C": "go out on a limb",
+        "D": "down to the wire"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": " - Joseph, I’m so busy, could you go for a walk with the dog? - Abigail, I’m ________ . I haven’t even done a half of my work.",
+      "choices": {
+        "A": "in the same boat",
+        "B": "scot-free",
+        "C": "feeding frenzy",
+        "D": "off the hook"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Oh my God, this car costs ______________ !",
+      "choices": {
+        "A": "a penny saved is a penny earned",
+        "B": "an arm and a leg",
+        "C": "as high as a kite",
+        "D": "a penny for your thoughts"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Miley _________ with the project. She made a few new presentations which had a success.",
+      "choices": {
+        "A": "went out on the town",
+        "B": "went out on a limb",
+        "C": "went the extra mile",
+        "D": "let bygones be bygones"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Oh, he’s from __________ . He’s from a rich respectable family and of course he got the best education - he graduated from Yale in 2011.",
+      "choices": {
+        "A": "toss-up",
+        "B": "the ivy league",
+        "C": "level playing field",
+        "D": "New York minute"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Bill, the pharmacy is _________ from the bank.",
+      "choices": {
+        "A": "kitty-corner",
+        "B": "as high as a kite",
+        "C": "against the clock",
+        "D": "on the fence"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Rachel, don’t ________ ! Now it’s more effective to keep calm and discuss the situation together.",
+      "choices": {
+        "A": "go down like a lead balloon",
+        "B": "get up on the wrong side of the bed",
+        "C": "wear your heart on your sleeve",
+        "D": "lose your head"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "From the time Sandra had married Steven she has been __________ . She doesn’t work and spends time where she wants.",
+      "choices": {
+        "A": "crying wolf",
+        "B": "living high on the hog",
+        "C": "adding insult to injury",
+        "D": "hitting the nail on the head"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Maria isn’t _____________ . Really, she can’t even identify whether you are pulling her leg or not.",
+      "choices": {
+        "A": "a level playing field",
+        "B": "piping down",
+        "C": "playing with a full deck",
+        "D": "living high on the hog"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "It was another __________ based on the public pressure. The company showed its total disrespect to the hundreds of its employees.",
+      "choices": {
+        "A": "knee-jerk reaction",
+        "B": "icing on the cake",
+        "C": "full monty",
+        "D": "dead ringer"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "George is a ____________ . He helps homeless people find a shelter.",
+      "choices": {
+        "A": "piece of cake",
+        "B": "hocus pocus",
+        "C": "a doubting Thomas",
+        "D": "good Samaritan"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "My little son is a (an) ______________ . I love him so much.",
+      "choices": {
+        "A": "devil’s advocate",
+        "B": "charley horse",
+        "C": "southpaw",
+        "D": "apple of my eye"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "I’m _____________ ! I have never seen Marilyn Manson before.",
+      "choices": {
+        "A": "a blessing in disguise",
+        "B": "an arm and a leg",
+        "C": "a piece of cake",
+        "D": "as high as a kite"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "I asked him for help and he came to me _________________ .",
+      "choices": {
+        "A": "not playing with a full deck",
+        "B": "at the drop of a hat",
+        "C": "feeding frenzy",
+        "D": "off the wrong foot"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "He believes that the country’s political system is _____________ .",
+      "choices": {
+        "A": "going to hell in a handbasket",
+        "B": "Coming hell or high water",
+        "C": "going down like a lead balloon",
+        "D": "under the weather"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Audrey has her ___________ ! She’s in love with Bailey and seems to be absolutely insane.",
+      "choices": {
+        "A": "hot potato",
+        "B": "head over heels",
+        "C": "fuddy-duddy",
+        "D": "piece of cake"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "I need to __________ . It’s 100% that I’ll get the role. But everything can happen.",
+      "choices": {
+        "A": "slap on the wrist",
+        "B": "cut to the chase",
+        "C": "knock on the wood",
+        "D": "down to the wire"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "We need a skilled employee who _______ and can teach newcomers.",
+      "choices": {
+        "A": "is not playing with a full deck",
+        "B": "is hitting the nail on the head",
+        "C": "gets up on the wrong side of the bed",
+        "D": "knows the ropes"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "This company pays well if you are on ____________ .",
+      "choices": {
+        "A": "an arm and a leg",
+        "B": "the graveyard shift",
+        "C": "the fence",
+        "D": "wine and dine"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Hey, Alton! Give me a __________ ! We’ve won the game.",
+      "choices": {
+        "A": "high five",
+        "B": "hot potato",
+        "C": "kitty-corner",
+        "D": "rule of thumb"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "- Bob, I think it would be better to change our nanny. - Yes, ________ . Our nanny has become really annoying.",
+      "choices": {
+        "A": "haste makes waste",
+        "B": "Elvis has left the building",
+        "C": "great minds think alike",
+        "D": " a bird in the hand is worth two in the bush"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Amanda is _________ . She is going to take the exams on Thursday.",
+      "choices": {
+        "A": "living high on the hog",
+        "B": "crying over spilt milk",
+        "C": "hitting the books",
+        "D": "going to hell in a handbasket"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "Mr. Stateham is in ___________ . Please, don’t disturb him.",
+      "choices": {
+        "A": "the green room",
+        "B": "skid row",
+        "C": "flea markets",
+        "D": "graveyard shift"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Oh, no, no more party for today. I’m going to ___________ right now.",
+      "choices": {
+        "A": "go out on a limb",
+        "B": "hit the hay",
+        "C": "let bygones be bygones",
+        "D": "go down like a lead balloon"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Jeremy doesn’t talk much, but when he does he __________________ .",
+      "choices": {
+        "A": "puts a sock in it",
+        "B": "hits the nail on the head",
+        "C": "puts the pedal to the metal",
+        "D": "goes out on a limb"
+      },
+      "correctAnswer": "B"
+    },
+    {
+      "question": "Dear, it’s so late already, let’s ____________ .",
+      "choices": {
+        "A": "start from the scratch",
+        "B": "get up on the wrong side of the bed",
+        "C": "kill two birds with one stone",
+        "D": "hit the sack"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "___________ ! And the rabbit disappears!",
+      "choices": {
+        "A": "Hocus Pocus",
+        "B": "Hot potato",
+        "C": "Rain check",
+        "D": "Toss-up"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Hold your horses, Archie. You’ll have another chance to tell him everything you think about him.",
+      "choices": {
+        "A": "The third time’s the charm",
+        "B": "A fool and his money are easily parted",
+        "C": "Hold your horses",
+        "D": "The bigger they are, the harder they fall"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "We all want our next president to be __________ .",
+      "choices": {
+        "A": "High five",
+        "B": "A dry run",
+        "C": "Above board",
+        "D": "A new kid on the block"
+      },
+      "correctAnswer": "C"
+    },
+    {
+      "question": "I felt that the actor forgot his text. Nevertheless, he _________ very well.",
+      "choices": {
+        "A": "Ad libbed",
+        "B": "Piped down",
+        "C": "Added insult to injury",
+        "D": "Pulled the plug"
+      },
+      "correctAnswer": "A"
+    },
+    {
+      "question": "Our company’s new strategy goes ____________ . I really don’t understand why they want to increase staff in these economic circumstances.",
+      "choices": {
+        "A": "In the bag",
+        "B": "In like Flynn",
+        "C": "Out on a limb",
+        "D": "Against the grain"
+      },
+      "correctAnswer": "D"
+    },
+    {
+      "question": "___________ , the doorbell rang.",
+      "choices": {
+        "A": "It takes two to tango",
+        "B": "Great minds think alike",
+        "C": "All of a sudden",
+        "D": "The third time’s the charm"
+      },
+      "correctAnswer": "C"
+    }
+  ]
+}

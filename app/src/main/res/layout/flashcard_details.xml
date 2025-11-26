@@ -1,0 +1,112 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/_8sdp"
+    android:orientation="vertical"
+    android:padding="@dimen/_16sdp"
+    android:background="?attr/colorPrimaryVariant"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingEnd="@dimen/_8sdp"
+        android:layout_marginBottom="@dimen/_8sdp"
+        >
+
+        <TextView
+            android:id="@+id/titleTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Title"
+            android:textColor="@color/colorWhite"
+            android:textSize="@dimen/_18ssp"
+            android:fontFamily="@font/firam"
+            android:paddingEnd="@dimen/_8sdp" />
+
+        <ImageView
+            android:id="@+id/speakerIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="Speaker"
+            android:padding="@dimen/_4sdp"
+            android:src="@drawable/ic_speaker" />
+
+        <ImageView
+            android:id="@+id/favoriteIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="Favorite"
+            android:padding="@dimen/_4sdp"
+            android:src="@drawable/ic_bookmark" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/descriptionTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:text="Description"
+        android:textSize="@dimen/_12ssp"
+        android:textColor="?attr/colorAccent"
+        android:fontFamily="@font/firam"
+        android:ellipsize="marquee"
+        android:paddingVertical="@dimen/_5sdp"
+        android:drawableStart="@drawable/ic_copy"
+        android:drawablePadding="@dimen/_8sdp"
+        android:drawableTint="?attr/colorAccent"
+        android:background="@drawable/rounded_border_background_white"
+        android:padding="@dimen/_8sdp"
+        android:layout_marginBottom="@dimen/_8sdp"
+        />
+
+    <TextView
+        android:id="@+id/exampleTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:text="Example"
+        android:textSize="@dimen/_12ssp"
+        android:textColor="?attr/colorAccent"
+        android:fontFamily="@font/firam"
+        android:ellipsize="marquee"
+        android:paddingVertical="@dimen/_5sdp"
+        android:drawableStart="@drawable/ic_hint_icon"
+        android:drawablePadding="@dimen/_8sdp"
+        android:drawableTint="?attr/colorAccent"
+        android:background="@drawable/rounded_border_background"
+        android:padding="@dimen/_8sdp" />
+
+
+
+
+    <!-- AdView for banner ad -->
+    <!--        android:layout_marginTop="620dp"-->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="bottom"
+        android:orientation="vertical">
+
+        <!-- AdView for banner ad -->
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center_horizontal"
+            app:adSize="BANNER"
+            app:adUnitId="@string/ad_mob_banner_id"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+    </RelativeLayout>
+
+
+</LinearLayout>

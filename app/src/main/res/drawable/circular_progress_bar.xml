@@ -1,0 +1,8 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Progress -->
+    <item android:id="@android:id/progress">
+        <shape>
+            <solid android:color="@color/colorCyan" /> <!-- Set initial progress color (cyan) -->
+        </shape>
+    </item>
+</layer-list>

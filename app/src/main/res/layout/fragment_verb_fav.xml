@@ -1,0 +1,48 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorPrimaryVariant"
+    android:orientation="vertical"
+    tools:context=".fragments.VerbFav">
+
+    <!-- RecyclerView to display the list of favorite items -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/favoriteRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        tools:listitem="@layout/item_verb_fav"
+        android:tag="RecyclerView" /> <!-- Add a unique tag -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:tag="EmptyStateLayout" > <!-- Add a unique tag -->
+
+        <!-- Icon -->
+        <ImageView
+            android:id="@+id/emptyfav"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/nav_bookmark"
+            android:layout_marginBottom="0dp"
+            android:tag="EmptyStateIcon" /> <!-- Add a unique tag -->
+
+        <!-- Text -->
+        <TextView
+            android:id="@+id/noFavoritesMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No Favorites Yet"
+            android:visibility="gone"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:tag="EmptyStateMessage" /> <!-- Add a unique tag -->
+
+    </LinearLayout>
+
+</LinearLayout>

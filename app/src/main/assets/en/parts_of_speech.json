@@ -1,0 +1,124 @@
+{
+  "grammarLessons": [
+    {
+      "lessonTitle": "Parts of Speech",
+      "categories": [
+        {
+          "lessonTitle": "categories t2",
+          "steps": [
+            {
+              "title": "Proper Nouns 2 ",
+              "subtitle": "ithis is noun 1 ",
+              "example": "New York, John, Coca-Cola",
+              "secondExample": "test 1 ",
+              "explanation": "Proper nouns refer to specific people, places, or things and are capitalized."
+            },
+            {
+              "title": "Proper Nouns 3 ",
+              "subtitle": "ithis is noun 2 ",
+              "example": "New York, John, Coca-Cola",
+              "secondExample": "test 1 ",
+              "explanation": "Proper nouns refer to specific people, places, or things and are capitalized."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "lessonTitle": "categories t3",
+          "steps": [
+            {
+              "title": "Proper Nouns 3333 ",
+              "subtitle": "ithis is noun 1 ",
+              "example": "New York, John, Coca-Cola",
+              "secondExample": "test 1 ",
+              "explanation": "Proper nouns refer to specific people, places, or things and are capitalized."
+            },
+            {
+              "title": "Proper Nouns 3 ",
+              "subtitle": "ithis is noun 2 ",
+              "example": "New York, John, Coca-Cola",
+              "secondExample": "test 1 ",
+              "explanation": "Proper nouns refer to specific people, places, or things and are capitalized."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonTitle": "Sentence Structure",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Tenses",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Voice",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Punctuation",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Syntax",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Agreement",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Modifiers",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Clauses",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Phrases",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Conjunctions",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Prepositions",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Interjections",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Articles",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Negation",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Question Formation",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Comparatives and Superlatives",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Gerunds and Infinitives",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Conditionals",
+      "categories": []
+    },
+    {
+      "lessonTitle": "Direct and Indirect Speech",
+      "categories": []
+    }
+  ]
+}

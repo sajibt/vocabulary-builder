@@ -1,0 +1,35 @@
+<!-- word_category_item.xml -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:layout_margin="@dimen/_5sdp"
+    android:background="@drawable/word_cat_border"
+    android:gravity="center">
+
+    <ImageView
+        android:id="@+id/ivCategoryIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_placeholder"
+        android:visibility="gone"
+        />
+
+    <TextView
+        android:id="@+id/tvCategoryName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ivCategoryIcon"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="@font/firan"
+        android:paddingStart="@dimen/_2sdp"
+        android:paddingEnd="@dimen/_2sdp"
+        android:text="Category Name"
+        android:textAlignment="center"
+        android:textColor="@color/w1"
+        android:textSize="@dimen/_13ssp" />
+
+</RelativeLayout>

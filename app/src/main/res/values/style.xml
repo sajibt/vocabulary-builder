@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme.Dialog" parent="Theme.AppCompat.DayNight.Dialog">
+        <item name="android:background">@drawable/round_bg_dark</item>
+        <item name="android:textColorPrimary">@color/colorGreyText</item>
+        <item name="android:textColorSecondary">?attr/colorAccent</item>
+        <item name="android:buttonStyle">@style/AppTheme.Dialog.Button</item>
+    </style>
+
+    <style name="AppTheme.Dialog.Button" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:textColor">?attr/colorAccent</item>
+    </style>
+
+
+    <style name="PopupMenuStyle" parent="@android:style/Widget.PopupMenu">
+        <!-- Set text color -->
+        <item name="android:listPopupWindowStyle">@color/colorWhite1</item>
+        <!-- Set background color -->
+        <item name="android:popupBackground">@drawable/rounded_popup_menu_background</item>
+        <!-- Set animation -->
+        <item name="android:popupAnimationStyle">@style/PopupMenuAnimation</item>
+
+    </style>
+
+
+    <style name="PopupMenuAnimation">
+        <item name="android:windowEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+
+    <style name="EditTextStyle" parent="Widget.AppCompat.EditText">
+        <item name="android:padding">16dp</item>
+        <item name="android:textColor">@color/w1</item>
+    </style>
+
+    <style name="Divider">
+        <item name="android:background">?android:attr/listDivider</item>
+        //you can give your color here. that will change all divider color in your app.
+    </style>
+
+    <style name="Divider.Horizontal" parent="Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        // You can change thickness here.
+
+    </style>
+
+    <style name="Divider.Vertical" parent="Divider">
+        <item name="android:layout_width">1dp</item>
+        <item name="android:layout_height">match_parent</item>
+    </style>
+
+
+    <!--    <style name="PopupMenuStyle" parent="@android:style/Widget.PopupMenu">-->
+    <!--        &lt;!&ndash; Set background color &ndash;&gt;-->
+    <!--        <item name="android:actionMenuTextColor">@color/colorWhite1</item>-->
+    <!--    </style>-->
+
+    <!--    <style name="popupOverflowMenu" parent="@style/Widget.MaterialComponents.PopupMenu.Overflow">-->
+    <!--        <item name="android:popupBackground">@drawable/rounded_popup_menu_background</item>-->
+    <!--    </style>-->
+
+    <!--    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">-->
+    <!--        &lt;!&ndash; Other style attributes &ndash;&gt;-->
+    <!--    </style>-->
+
+
+</resources>

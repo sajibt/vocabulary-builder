@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/_10sdp"
+    android:background="@drawable/item_bg"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/_20sdp"
+    android:paddingVertical="@dimen/_8sdp">
+
+    <!--    <TextView-->
+    <!--        android:id="@+id/tvWordName"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:fontFamily="@font/firam"-->
+    <!--        android:text="@string/intialize_git"-->
+    <!--        android:textColor="@color/colorWhite"-->
+    <!--        android:textSize="@dimen/_14ssp" />-->
+
+
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_1sdp"
+        android:background="@drawable/item_bg">
+        <!--        android:paddingVertical="@dimen/_8sdp"-->
+        <!--        android:paddingHorizontal="@dimen/_20sdp"-->
+        <TextView
+            android:id="@+id/tvWordName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:fontFamily="@font/firam"
+            android:text="@string/intialize_word"
+            android:textColor="@color/colorWhite"
+            android:textSize="@dimen/_14ssp" />
+<!--        android:layout_toStartOf="@id/ivBookmark"-->
+<!--        android:layout_marginEnd="@dimen/_4sdp"-->
+
+        <ImageView
+            android:id="@+id/ivBookmark"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:contentDescription="Bookmark"
+            android:padding="@dimen/_5sdp"
+            android:src="@drawable/ic_bookmark" />
+
+
+        <ImageView
+            android:id="@+id/ivSpeaker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_toEndOf="@id/tvWordName"
+            android:clickable="true"
+            android:contentDescription="speaker"
+            android:padding="@dimen/_5sdp"
+            android:src="@drawable/ic_speaker" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        >
+
+        <TextView
+            android:id="@+id/tvWordDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/firam"
+            android:text="@string/word_def"
+            android:gravity="center_vertical|center_horizontal"
+            android:textColor="@color/colorGreyText"
+            android:textSize="@dimen/_10ssp"
+            android:textStyle="bold" />
+
+        <View
+            android:id="@+id/tvline"
+            android:layout_width="wrap_content"
+            android:layout_height="3dp"
+            android:background="@drawable/table_border"
+            android:layout_below="@id/tvWordDescription"
+            android:layout_alignStart="@id/tvWordDescription"
+            android:layout_alignEnd="@id/tvWordDescription"
+            />
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:background="@drawable/round_bg_dark"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="@dimen/_5sdp">
+
+        <!--        // change tvcommands to  definition -->
+        <TextView
+            android:id="@+id/definition"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:drawablePadding="@dimen/_8sdp"
+            android:ellipsize="marquee"
+            android:fontFamily="@font/firam"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:maxLines="1"
+            android:paddingVertical="@dimen/_5sdp"
+            android:singleLine="true"
+            android:text="@string/word_init"
+            android:textColor="?attr/colorAccent"
+            android:textSize="@dimen/_12ssp"
+            app:drawableStartCompat="@drawable/ic_copy"
+            app:drawableTint="?attr/colorAccent"
+            />
+
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/text_example"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:fontFamily="@font/firam"
+        android:text="@string/example"
+        android:textColor="@color/colorWhite"
+        android:textSize="@dimen/_11ssp" />
+
+    <TextView
+        android:id="@+id/tvWordExample"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/firam"
+        android:text="@string/word_example"
+        android:textColor="@color/colorGreyText"
+        android:textSize="@dimen/_10ssp" />
+
+<!--    <FrameLayout-->
+<!--        android:id="@+id/native_ad_container"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content" />-->
+
+</LinearLayout>

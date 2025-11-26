@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">VocabBuilder</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="intialize_cat">Intialize Categories</string>
+    <string name="intialize_word">Moiety</string>
+    <string name="word_def">Word Definition</string>
+    <string name="word_pronunciation">/ˈmoʊdʒoʊ/</string>
+    <string name="word_desc">(noun) a magic charm, talisman, or spell</string>
+    <string name="word_init">(noun) a magic charm, talisman, or spell</string>
+    <string name="word_example">The witch\'s mojo was strong enough to make any man in the village fall head-over-heels for her.</string>
+    <string name="search_command">Search...</string>
+    <string name="tagline">Grow your  knowledge</string>
+    <string name="one">1</string>
+    <string name="lesson_description">Description</string>
+    <string name="lesson_explanation">Explanation</string>
+    <string name="learn_progress">Word Progress</string>
+    <string name="tagline2">Transform your English skills</string>
+    <string name="complete_lesson">Complete Lesson</string>
+    <string name="report_bug">Report Bug</string>
+    <string name="suggestions">Suggestions</string>
+    <string name="rate_us">Rate Us</string>
+    <string name="share_app">Share App</string>
+    <string name="app_version">V%1$s</string>
+    <string name="open">open</string>
+    <string name="close">close</string>
+    <string name="example">Example</string>
+    <string name="daily_notification">Daily Notification (%1$s)</string>
+    <string name="source_code">Source Code</string>
+    <string name="developer">About Developer</string>
+    <string name="dialog_text">Sorry, An unexpected error occurred.\n\nDo you want to send a crash report to the developer?</string>
+    <string name="dialog_title">Crash Report</string>
+    <string name="dialog_positive">Send</string>
+    <string name="dialog_negative">Cancel</string>
+    <string name="font_size_setting">Font Size Setting</string>
+    <string name="preview">Preview</string>
+    <string name="title">Title</string>
+    <string name="sub_title">Subtitle</string>
+    <string name="definition">Definition</string>
+    <string name="description">Description</string>
+    <string name="save">Save</string>
+    <string name="reset_to_default">Reset to default</string>
+    <string name="english_default">English (Default)</string>
+    <string name="italian">Italian</string>
+    <string name="language_setting">Language Setting</string>
+    <string name="russian">Russian</string>
+    <string name="spanish">Spanish</string>
+    <string name="portuguese">Portuguese</string>
+    <string name="german">German</string>
+    <string name="quiz">Quiz</string>
+    <string name="test_learn_excel">Learn | Quiz | Improve</string>
+    <string name="level_up_your_skill">Quiz to Skill Up!</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="quiz_question">What command is used to the commit history for a specific file?</string>
+    <string name="quiz_choice1">Word log</string>
+    <string name="check_answer">Check Answer</string>
+    <string name="next_question">Next Question</string>
+    <string name="finish">Finish</string>
+    <string name="remaining_questions">%1$d/%2$d</string>
+    <string name="chinese_simplified">Chinese-Simplified</string>
+    <string name="turkish">Turkish</string>
+    <string name="about_developer">About Developer</string>
+    <string name="vishal_singh">Vishal Singh</string>
+    <string name="bio">A passionate developer from India with 3+ years experience in Android Development.Also skilled in Rust and Go for backend development</string>
+    <string name="follow_me">Follow Me</string>
+    <string name="credits">Credits</string>
+    <string name="last_quiz_result">Last Quiz Result</string>
+    <string name="_10">10</string>
+    <string name="more_apps">More Apps</string>
+    <string name="filter">Filter</string>
+    <string name="sort_by_name_a_to_z">Sort A-Z</string>
+    <string name="sort_by_name_z_to_a">Sort Z-A</string>
+    <string name="sort_by_id">Default</string>
+
+
+    <!--    admob -->
+    <!--    use this for manifeest-->
+    <!--    <string name="admob_appId_test">ca-app-pub-3940256099942544~3347511713 </string>-->
+    <string name="admob_appId">ca-app-pub-8984093000710401~6986536906</string>
+
+    <string name="ad_mob_banner_id">ca-app-pub-8984093000710401/4666908590</string>
+    <!--    <string name="ad_mob_test_banner_id">ca-app-pub-3940256099942544/6300978111</string>-->
+
+
+    <!--    only uses one native ads-->
+    <!--    <string name="admob_native_test">ca-app-pub-3940256099942544/2247696110</string>-->
+    <string name="admob_native">ca-app-pub-8984093000710401/3415791703</string>
+
+    <!--    interstitial ads-->
+    <!--    <string name="admob_interstitial_test">ca-app-pub-3940256099942544/1033173712</string>-->
+    <string name="admob_interstitial">ca-app-pub-8984093000710401/4004563618</string>
+
+
+
+    <string name="infinitive">infinitive</string>
+    <string name="simple_past">simple_past</string>
+    <string name="past_participle">Past Participle</string>
+    <string name="past_participle_example">Past Participle</string>
+    <string name="past_simple_example">Past Simple</string>
+    <string name="past_simple">Past Simple</string>
+
+
+
+
+<!--     timer -->
+    <string name="timer_format">%d seconds</string>
+
+
+</resources>

@@ -1,0 +1,105 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'kotlin-kapt'
+    id 'androidx.navigation.safeargs.kotlin'
+    id 'kotlin-parcelize'
+}
+
+android {
+    namespace 'englishlearn.vocabularygame.vocabbuilder'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "englishlearn.vocabularygame.vocabbuilder"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+//    viewBinding {
+//        enabled = true
+//    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            debuggable false
+
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+}
+
+dependencies {
+
+    implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    //ViewModal and livedata
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0'
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.7.0'
+
+    //gson
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    //navigation
+    implementation "androidx.navigation:navigation-fragment-ktx:2.7.7"
+    implementation "androidx.navigation:navigation-ui-ktx:2.7.7"
+
+    //scalable unit & text size
+    implementation 'com.intuit.ssp:ssp-android:1.0.6'
+    implementation 'com.intuit.sdp:sdp-android:1.0.6'
+
+
+    //room database
+    def room_version = "2.6.1"
+    implementation "androidx.room:room-runtime:$room_version"
+    kapt "androidx.room:room-compiler:$room_version"
+    // for coroutine features we need to use this
+    implementation "androidx.room:room-ktx:$room_version"
+
+
+    implementation"com.google.android.gms:play-services-ads:23.0.0"
+
+    // Retro fit setup
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+
+
+    // play store auto update
+    //noinspection PlaySdkIndexDeprecated
+    implementation 'com.google.android.play:core:1.10.3'
+//    implementation 'com.google.android.play:core-ktx:1.8.1'
+    // database security
+//    implementation 'org.apache.commons:commons-compress:1.21'
+//    implementation "net.zetetic:android-database-sqlcipher:4.4.0"
+//    implementation 'androidx.sqlite:sqlite:2.1.0'
+//    implementation 'org.bouncycastle:bcprov-jdk15on:1.68'
+
+
+
+    //acra - crash reports
+    def acraVersion = '5.10.1'
+    implementation "ch.acra:acra-mail:$acraVersion"
+    implementation "ch.acra:acra-dialog:$acraVersion"
+
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}

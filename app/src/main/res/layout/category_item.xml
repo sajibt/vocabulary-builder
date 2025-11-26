@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/relativeLayout"
+    android:layout_width="@dimen/_120sdp"
+    android:layout_height="100dp"
+    android:layout_marginStart="@dimen/_5sdp"
+    android:layout_marginBottom="@dimen/_15sdp"
+    android:background="@drawable/item_lesson_bg_unlocked">
+
+    <!--    android:layout_width="@dimen/_120sdp"-->
+    <!--    android:layout_height="@dimen/_150sdp"-->
+
+    <TextView
+        android:id="@+id/tvCategoryTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:fontFamily="@font/roboto_medium"
+        android:text="@string/intialize_cat"
+        android:textAlignment="center"
+        android:textColor="@color/w1"
+        android:textSize="@dimen/_13ssp" />
+
+
+</RelativeLayout>
